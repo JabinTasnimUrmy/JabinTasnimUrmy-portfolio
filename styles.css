@@ -1071,3 +1071,58 @@ a:hover {
     opacity: 0;
   }
 }
+
+/* ===== Mobile fixes (≤ 640px) ===== */
+@media (max-width: 640px) {
+  .container{width:94%; padding:0 .75rem;}
+
+  /* Header */
+  .nav{padding:.75rem 1rem;}
+  .nav .logo{
+    font-size: clamp(0.98rem, 4vw, 1.1rem);
+    line-height: 1.2;
+    white-space: normal;   /* allow wrapping so the name never gets cut */
+    word-break: break-word;
+  }
+
+  /* Hero */
+  .hero{min-height:auto; padding:2.25rem 0 1rem;}
+  .hero-content{
+    flex-direction: column;          /* stack image and text */
+    align-items: center;
+    gap: 1.25rem;
+    text-align: center;              /* nicer on phones */
+  }
+  .hero-image-wrapper{width: 170px; height:170px;}      /* smaller blob */
+  .hero-image-wrapper::before{top:-8px; left:-8px;}     /* tighter glow ring */
+
+  /* Titles – scale down & wrap safely */
+  .hero-text h1{                       /* “Hello, I'm …” */
+    font-size: clamp(1.6rem, 7vw, 2.2rem);
+    line-height: 1.15;
+  }
+  .hero-text h2,
+  .hero-text .display-name,
+  .hero-text .accent{                  /* big name line */
+    font-size: clamp(1.8rem, 8.2vw, 2.6rem);
+    line-height: 1.12;
+    display: block;
+    overflow-wrap: anywhere;          /* never overflow horizontally */
+    word-break: break-word;
+  }
+
+  .hero-buttons{flex-wrap: wrap; justify-content:center; gap:.75rem;}
+  .social-icons{justify-content:center;}
+  .hero-stats{grid-template-columns: repeat(2,1fr);}
+
+  .section{padding:3rem 0;}           /* a bit tighter vertical rhythm */
+}
+
+/* Even smaller phones (≤ 380px) */
+@media (max-width: 380px){
+  .hero-image-wrapper{width:150px; height:150px;}
+  .hero-text h1{font-size: 1.5rem;}
+  .hero-text h2,
+  .hero-text .display-name,
+  .hero-text .accent{font-size: 1.9rem;}
+}
