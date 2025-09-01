@@ -150,7 +150,7 @@ document.addEventListener("mousemove", (e) => {
 // -- Animated Title Typing Effect --
 document.addEventListener('DOMContentLoaded', () => {
   const animatedTitle = document.getElementById('animated-title');
-  const titles = ['HPC Enthusiast', 'AI/ML Developer', 'Software Engineer'];
+  const titles = ['HPC Enthusiast', 'AI/ML Engineer', 'Software Engineer', 'DevOps Enthusiast'];
   let titleIndex = 0;
   let charIndex = 0;
   let isDeleting = false;
@@ -191,3 +191,12 @@ document.addEventListener('DOMContentLoaded', () => {
     setTimeout(type, 500);
   }
 });
+
+// Ensure mobile opens the compose sheet with recipient prefilled
+const emailLink = document.getElementById('email-link');
+if (emailLink) {
+  emailLink.addEventListener('click', (e) => {
+    // some mobile browsers/webviews ignore mailto unless we set location directly
+    window.location.href = emailLink.href;
+  });
+}
