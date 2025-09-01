@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <!-- Falling stars background. This unordered list contains individual star elements that are animated via CSS to gently fall down the page.  Placing this immediately inside the body ensures the stars are rendered behind the rest of the content. -->
+  <ul class="stars" aria-hidden="true">
+    <li></li>
+    <li></li>
+    <li></li>
+    <li></li>
+    <li></li>
+    <li></li>
+    <li></li>
+    <li></li>
+    <li></li>
+    <li></li>
+    <li></li>
+    <li></li>
+    <li></li>
+    <li></li>
+    <li></li>
+    <li></li>
+    <li></li>
+    <li></li>
+    <li></li>
+    <li></li>
+    <li></li>
+    <li></li>
+    <li></li>
+    <li></li>
+    <li></li>
+    <li></li>
+    <li></li>
+    <li></li>
+    <li></li>
+    <li></li>
+    <li></li>
+    <li></li>
+    <li></li>
+    <li></li>
+  </ul>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jabin Tasnim Urmy – Portfolio</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- Use Poppins for a more modern look; fallback to Inter if it fails to load -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Icons -->
+  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+ 
+  <!-- Navigation -->
+  <header id="header">
+    <nav class="container nav">
+      <div class="logo">Jabin Tasnim Urmy</div>
+      <button id="nav-toggle" aria-label="Open menu" class="nav-toggle"><ion-icon name="menu-outline"></ion-icon></button>
+      <ul id="nav-menu" class="nav-menu">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <!--<li class="cv-btn-container"><a href="Profile.pdf" class="cv-btn" download>Download CV</a></li> -->
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="section hero">
+    <div class="container hero-content">
+        <!-- Wrapper for the hero image: this extra container allows us to draw a glow around an irregular blob shape while keeping the photo clipped nicely inside. -->
+        <div class="hero-image-wrapper">
+          <div class="hero-image">
+            <img src="images/profile2.jpeg" alt="Portrait of Jabin Tasnim Urmy">
+          </div>
+        </div>
+      <div class="hero-text">
+        <h1>Hello, I'm <span class="accent">Jabin&nbsp;Tasnim&nbsp;Urmy</span></h1>
+        <!--<p class="subtitle">HPC &amp; AI/ML Engineer</p> -->
+        <p class="subtitle"><span id="animated-title"></span></p> 
+        <p class="intro">I build scalable, intelligent software that connects high‑performance computing, machine learning and cloud‑native systems.</p>
+        <div class="hero-buttons">
+          <a href="#contact" class="btn hire-me-btn">Hire&nbsp;Me</a>
+          <a href="#contact" class="btn contact-me-btn">Contact&nbsp;Me</a>
+        </div>
+        <div class="social-icons">
+          <a href="https://github.com/JabinTasnimUrmy" target="_blank" aria-label="GitHub"><ion-icon name="logo-github"></ion-icon></a>
+          <a href="https://www.linkedin.com/in/jabin-tasnim-khan-urmy" target="_blank" aria-label="LinkedIn"><ion-icon name="logo-linkedin"></ion-icon></a>
+        </div>
+        <div class="hero-stats">
+          <div class="counter-item">
+            <span class="counter-number" data-target="2">0</span>
+            <span class="counter-label">Years&nbsp;Experience</span>
+          </div>
+          <div class="counter-item">
+            <span class="counter-number" data-target="20">0</span>
+            <span class="counter-label">Major&nbsp;Projects</span>
+          </div>
+          <div class="counter-item">
+            <span class="counter-number" data-target="35">0</span>
+            <span class="counter-label">Technologies</span>
+          </div>
+          <div class="counter-item">
+            <span class="counter-number" data-target="10">0</span>
+            <span class="counter-label">Satisfied&nbsp;Collaborators</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="section services">
+    <div class="container">
+      <h2 class="section-title">Services</h2>
+      <div class="service-grid">
+        <!-- Service 1: HPC & High‑Performance Computing -->
+        <div class="service-card">
+          <ion-icon name="rocket-outline"></ion-icon>
+          <h3>&nbsp;High‑Performance<br>&nbsp;Computing</h3>
+          <p>Designing and optimising parallel applications using MPI, CUDA and OpenMP. Building scalable HPC pipelines on clusters and cloud platforms with thorough performance benchmarking and tuning.</p>
+        </div>
+        <!-- Service 2: AI / Machine Learning -->
+        <div class="service-card">
+          <ion-icon name="pulse-outline"></ion-icon>
+          <h3>AI&nbsp;/&nbsp;Machine&nbsp;Learning</h3>
+          <p>Developing end‑to‑end AI solutions with PyTorch and TensorFlow, including deep learning architectures for computer vision and natural language processing, and deploying models for real‑world inference.</p>
+        </div>
+        <!-- Service 3: DevOps & Backend -->
+        <div class="service-card">
+          <ion-icon name="build-outline"></ion-icon>
+          <h3>DevOps&nbsp;&amp;&nbsp;Backend</h3>
+          <p>Building robust backend systems and APIs with Python, C++ and Java. Automating workflows with CI/CD pipelines, Docker and Kubernetes to ensure reliable, reproducible deployments.</p>
+        </div>
+        <!-- Service 4: SEO & Web Development -->
+        <div class="service-card">
+          <ion-icon name="globe-outline"></ion-icon>
+          <h3>SEO&nbsp;&amp;<br>&nbsp;Web&nbsp;Development</h3>
+          <p>Implementing on‑page and technical SEO strategies to improve website visibility and user experience, and creating responsive full‑stack web applications using Node.js, React and modern web technologies.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section about">
+    <div class="container">
+      <h2 class="section-title">About&nbsp;Me</h2>
+      <div class="about-container glass-card">
+        <div class="about-image">
+          <img src="images/profile3.jpeg" alt="Profile photo of the site owner">
+        </div>
+        <div class="about-content">
+          <p>
+            I’m a Master’s student in <strong>High‑Performance Computing</strong> at the University of Luxembourg, focused on developing intelligent, scalable software that connects HPC, AI/ML and cloud‑native systems. My projects span from regression testing HPC clusters to AI applications like <em>RepoFinder&nbsp;AI</em>, <em>Real‑time&nbsp;lip‑reading</em> and <em>spatio‑temporal&nbsp;video&nbsp;analysis</em> — turning complex research into solutions that work in practice.
+          </p>
+          <p>
+            On the engineering side I design backend systems, APIs and automation workflows with Python, C++, Java, Flask/FastAPI, SQL and Git, and apply DevOps practices, CI/CD, Docker and distributed systems to ensure performance and reliability. In AI/ML I work with PyTorch, TensorFlow and Transformers, while in HPC I specialize in MPI, CUDA, OpenMP and benchmarking with ReFrame and OSU tools.
+          </p>
+          <p>
+            I enjoy tackling challenges with real impact — from improving HPC system performance to building data‑driven solutions for startups and enabling innovation in finance, media and cloud platforms. I thrive in collaborative environments and aim to build software that not only scales, but also makes a difference.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="section skills">
+    <div class="container">
+      <h2 class="section-title">Skills</h2>
+      <div class="skill-grid">
+        <!-- Programming skills -->
+        <div class="skill-category">
+          <h3><ion-icon name="code-slash-outline"></ion-icon> Programming</h3>
+          <ul>
+            <li>Python</li>
+            <li>C/C++</li>
+            <li>Java</li>
+            <li>Scala</li>
+            <li>TLA+</li>
+            <li>SQL &amp; NoSQL</li>
+            <li>Bash/Shell scripting</li>
+            <li>LaTeX</li>
+          </ul>
+        </div>
+        <!-- Artificial intelligence and machine learning skills -->
+        <div class="skill-category">
+          <h3><ion-icon name="pulse-outline"></ion-icon> AI&nbsp;/&nbsp;ML</h3>
+          <ul>
+            <li class="skill-entry">
+              <span class="skill-title">Deep Learning</span>
+              <button class="read-more-btn">Read more</button>
+              <p class="skill-desc">Design and training of neural networks using PyTorch and TensorFlow for vision, NLP and multimodal tasks.</p>
+            </li>
+            <li class="skill-entry">
+              <span class="skill-title">Computer Vision</span>
+              <button class="read-more-btn">Read more</button>
+              <p class="skill-desc">Natural language processing with modern transformer models for semantic search, classification and conversational agents.</p>
+            </li>
+            <li class="skill-entry">
+              <span class="skill-title">NLP</span>
+              <button class="read-more-btn">Read more</button>
+              <p class="skill-desc">Natural language processing with modern transformer models for semantic search, classification and conversational agents.</p>
+            </li>
+            <li class="skill-entry">
+              <span class="skill-title">Generative AI</span>
+              <button class="read-more-btn">Read more</button>
+              <p class="skill-desc">Development of spatio‑temporal models for image and video understanding, including real‑time detection and recognition.</p>
+            </li>
+            <li class="skill-entry">
+              <span class="skill-title">Pytorch, TensorFlow</span>
+              <button class="read-more-btn">Read more</button>
+              <p class="skill-desc">Expertise in LSTM, Bi‑LSTM and CTC techniques for translating unaligned sequences in speech and text applications.</p>
+            </li>
+            <li class="skill-entry">
+              <span class="skill-title">Spatio‑Temporal Models</span>
+              <button class="read-more-btn">Read more</button>
+              <p class="skill-desc">Development of spatio‑temporal models for image and video understanding, including real‑time detection and recognition.</p>
+            </li>
+            <li class="skill-entry">
+              <span class="skill-title">Model Deployment</span>
+              <button class="read-more-btn">Read more</button>
+              <p class="skill-desc">Packaging and deploying models via Flask/FastAPI with robust RESTful interfaces and scalable infrastructure.</p>
+            </li>
+          
+          </ul>
+        </div>
+        <!-- High‑Performance Computing skills -->
+        <div class="skill-category">
+          <h3><ion-icon name="speedometer-outline"></ion-icon> HPC</h3>
+          <ul>
+            <li class="skill-entry">
+              <span class="skill-title">Parallel Programming</span>
+              <button class="read-more-btn">Read more</button>
+              <p class="skill-desc">Designing scalable algorithms using MPI, CUDA and OpenMP to harness multicore CPUs and GPUs for high‑performance workloads.</p>
+            </li>
+            <li class="skill-entry">
+              <span class="skill-title">GPU Computing</span>
+              <button class="read-more-btn">Read more</button>
+              <p class="skill-desc">Designing scalable algorithms using MPI, CUDA and OpenMP to harness multicore CPUs and GPUs for high‑performance workloads.</p>
+            </li>
+            <li class="skill-entry">
+              <span class="skill-title">MPI, CUDA, OpenMP</span>
+              <button class="read-more-btn">Read more</button>
+              <p class="skill-desc">Designing scalable algorithms using MPI, CUDA and OpenMP to harness multicore CPUs and GPUs for high‑performance workloads.</p>
+            </li>
+            <li class="skill-entry">
+              <span class="skill-title">Clustering</span>
+              <button class="read-more-btn">Read more</button>
+              <p class="skill-desc">Managing resources and workloads on HPC clusters using SLURM and other schedulers for optimal utilisation.</p>
+            </li>
+            <li class="skill-entry">
+              <span class="skill-title">Chapel</span>
+              <button class="read-more-btn">Read more</button>
+              <p class="skill-desc">Managing resources and workloads on HPC clusters using SLURM and other schedulers for optimal utilisation.</p>
+            </li>
+            <li class="skill-entry">
+              <span class="skill-title">Job Scheduling</span>
+              <button class="read-more-btn">Read more</button>
+              <p class="skill-desc">Managing resources and workloads on HPC clusters using SLURM and other schedulers for optimal utilisation.</p>
+            </li>
+            <li class="skill-entry">
+              <span class="skill-title">Accelerator Programming</span>
+              <button class="read-more-btn">Read more</button>
+              <p class="skill-desc">Accelerating scientific applications with GPUs and accelerator hardware, utilising CUDA and performance‑tuned kernels.</p>
+            </li>
+            <li class="skill-entry">
+              <span class="skill-title">Resource Management (SLURM)</span>
+              <button class="read-more-btn">Read more</button>
+              <p class="skill-desc">Managing resources and workloads on HPC clusters using SLURM and other schedulers for optimal utilisation.</p>
+            </li>
+            <li class="skill-entry">
+              <span class="skill-title">Performance Tuning &amp; Benchmarking (ReFrame, OSU)</span>
+              <button class="read-more-btn">Read more</button>
+              <p class="skill-desc">Evaluating performance using ReFrame, OSU Micro‑Benchmarks and other tools to identify bottlenecks and optimise code.</p>
+            </li>
+            <li class="skill-entry">
+              <span class="skill-title">Compilation, debugging, profiling & Testing on HPC</span>
+              <button class="read-more-btn">Read more</button>
+              <p class="skill-desc">Evaluating performance using ReFrame, OSU Micro‑Benchmarks and other tools to identify bottlenecks and optimise code.</p>
+            </li>
+            <li class="skill-entry">
+              <span class="skill-title">HPC platform and command line environment</span>
+              <button class="read-more-btn">Read more</button>
+              <p class="skill-desc">Evaluating performance using ReFrame, OSU Micro‑Benchmarks and other tools to identify bottlenecks and optimise code.</p>
+            </li>
+
+            
+          </ul>
+        </div>
+        <!-- DevOps and backend engineering skills -->
+        <div class="skill-category">
+          <h3><ion-icon name="server-outline"></ion-icon> DevOps &amp; Backend</h3>
+          <ul>
+            <li class="skill-entry">
+              <span class="skill-title">Docker</span>
+              <button class="read-more-btn">Read more</button>
+              <p class="skill-desc">Building reproducible environments with Docker and orchestrating deployments with Kubernetes for scalable microservices.</p>
+            </li>
+            <li class="skill-entry">
+              <span class="skill-title">Terraform (IaC)</span>
+              <button class="read-more-btn">Read more</button>
+              <p class="skill-desc">Building reproducible environments with Docker and orchestrating deployments with Kubernetes for scalable microservices.</p>
+            </li>
+            <li class="skill-entry">
+              <span class="skill-title">Kubernetes</span>
+              <button class="read-more-btn">Read more</button>
+              <p class="skill-desc">Building reproducible environments with Docker and orchestrating deployments with Kubernetes for scalable microservices.</p>
+            </li>
+            <li class="skill-entry">
+              <span class="skill-title">CI/CD (GitHub Actions)</span>
+              <button class="read-more-btn">Read more</button>
+              <p class="skill-desc">Implementing continuous integration and delivery pipelines with GitHub Actions to streamline testing and deployment.</p>
+            </li>
+            <li class="skill-entry">
+              <span class="skill-title">Flask/FastAPI </span>
+              <button class="read-more-btn">Read more</button>
+              <p class="skill-desc">Developing lightweight, high‑performance REST APIs using Flask or FastAPI for backend services.</p>
+            </li>
+            <li class="skill-entry">
+              <span class="skill-title"> RESTful API</span>
+              <button class="read-more-btn">Read more</button>
+              <p class="skill-desc">Developing lightweight, high‑performance REST APIs using Flask or FastAPI for backend services.</p>
+            </li>
+            <li class="skill-entry">
+              <span class="skill-title">Version Control &amp; Collaboration (Git)</span>
+              <button class="read-more-btn">Read more</button>
+              <p class="skill-desc">Expert in git workflows for collaborative development, code review and version management.</p>
+            </li>
+            <li class="skill-entry">
+              <span class="skill-title">QoS in TCP/IP</span>
+              <button class="read-more-btn">Read more</button>
+              <p class="skill-desc">Expert in git workflows for collaborative development, code review and version management.</p>
+            </li>
+            <li class="skill-entry">
+              <span class="skill-title">Routing and Flow Control</span>
+              <button class="read-more-btn">Read more</button>
+              <p class="skill-desc">Expert in git workflows for collaborative development, code review and version management.</p>
+            </li>
+          </ul>
+        </div>
+        <!-- Foundations &amp; Math -->
+        <div class="skill-category">
+          <h3><ion-icon name="analytics-outline"></ion-icon> Foundations</h3>
+          <ul>
+            <li class="skill-entry">
+              <span class="skill-title">Networking & Distributed Systems</span>
+              <button class="read-more-btn">Read more</button>
+              <p class="skill-desc">Strong foundation in mathematical methods, probability and statistics used in algorithm design and analysis.</p>
+            </li>
+            <li class="skill-entry">
+              <span class="skill-title">Computer Architecture &amp; Systems</span>
+              <button class="read-more-btn">Read more</button>
+              <p class="skill-desc">Understanding of processor architecture, memory hierarchy and operating systems fundamentals to optimise code for specific hardware.</p>
+            </li>
+            <li class="skill-entry">
+              <span class="skill-title">Software Engineering Principles</span>
+              <button class="read-more-btn">Read more</button>
+              <p class="skill-desc">Knowledge of design patterns, testing and clean code practices ensuring robustness and maintainability.</p>
+            </li>
+            <li class="skill-entry">
+              <span class="skill-title">Parallel Algorithms &amp; Data Structures</span>
+              <button class="read-more-btn">Read more</button>
+              <p class="skill-desc">Designing and analysing parallel algorithms and data structures for multicore and distributed systems.</p>
+            </li>
+            <li class="skill-entry">
+              <span class="skill-title">Constraint Programming</span>
+              <button class="read-more-btn">Read more</button>
+              <p class="skill-desc">Designing and analysing parallel algorithms and data structures for multicore and distributed systems.</p>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Data &amp; Big Data -->
+        <div class="skill-category">
+          <h3><ion-icon name="cloud-outline"></ion-icon> Data&nbsp;&amp;&nbsp;Big&nbsp;Data</h3>
+          <ul>
+            <li class="skill-entry">
+              <span class="skill-title">Apache Hadoop &amp; MapReduce</span>
+              <button class="read-more-btn">Read more</button>
+              <p class="skill-desc">Automating dataflows and integrating APIs to streamline data ingestion and processing pipelines.</p>
+            </li>
+            <li class="skill-entry">
+              <span class="skill-title">NoSQL, Apache&nbsp;Spark &amp; Big Data Analytics</span>
+              <button class="read-more-btn">Read more</button>
+              <p class="skill-desc">Handling large‑scale datasets using NoSQL databases and processing them with Spark for analytics.</p>
+            </li>
+            <li class="skill-entry">
+              <span class="skill-title">Distributed File System & Distributed clustering</span>
+              <button class="read-more-btn">Read more</button>
+              <p class="skill-desc">Automating dataflows and integrating APIs to streamline data ingestion and processing pipelines.</p>
+            </li>
+            <li class="skill-entry">
+              <span class="skill-title">Dataflow Automation &amp; API Integration</span>
+              <button class="read-more-btn">Read more</button>
+              <p class="skill-desc">Automating dataflows and integrating APIs to streamline data ingestion and processing pipelines.</p>
+            </li>
+            <li class="skill-entry">
+              <span class="skill-title">Geospatial Data analysis</span>
+              <button class="read-more-btn">Read more</button>
+              <p class="skill-desc">Automating dataflows and integrating APIs to streamline data ingestion and processing pipelines.</p>
+            </li>
+            <li class="skill-entry">
+              <span class="skill-title">Data Engineering &amp; Pipelines</span>
+              <button class="read-more-btn">Read more</button>
+              <p class="skill-desc">Building scalable data pipelines and ETL processes to support analytics and machine learning workloads.</p>
+            </li>
+            <li class="skill-entry">
+              <span class="skill-title">Data Analysis, Cleaning &amp; Management</span>
+              <button class="read-more-btn">Read more</button>
+              <p class="skill-desc">Performing data cleaning, transformation and statistical analysis for insights and decision‑making.</p>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Web Development and SEO -->
+        <div class="skill-category">
+          <h3><ion-icon name="desktop-outline"></ion-icon>Web Dev & SEO</h3>
+          <ul>
+            <li class="skill-entry">
+              <span class="skill-title">HTML, CSS, &amp JavaScript(JS)</span>
+              <button class="read-more-btn">Read more</button>
+              <p class="skill-desc">Developing full‑stack web applications with JavaScript, Node.js, Express and React.</p>
+            </li>
+            <li class="skill-entry">
+              <span class="skill-title">Node.js, Express.js & React.js</span>
+              <button class="read-more-btn">Read more</button>
+              <p class="skill-desc">End‑to‑end web application development from frontend to backend, handling business logic and database integration.</p>
+            </li>
+            <li class="skill-entry">
+              <span class="skill-title">E‑commerce SEO & On‑Page SEO</span>
+              <button class="read-more-btn">Read more</button>
+              <p class="skill-desc">Implementing on‑page and technical SEO strategies to improve website visibility and user experience.</p>
+            </li>
+            <li class="skill-entry">
+              <span class="skill-title">SEO audits & Performance Metrics</span>
+              <button class="read-more-btn">Read more</button>
+              <p class="skill-desc">Optimising e‑commerce sites and landing pages for search ranking, conversion rates and user engagement.</p>
+            </li>
+          </ul>
+        </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="section projects">
+    <div class="container">
+      <h2 class="section-title">Projects</h2>
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="hpc">HPC</button>
+        <button class="filter-btn" data-filter="ai">AI / ML</button>
+        <button class="filter-btn" data-filter="devops">DevOps / Backend</button>
+      </div>
+      <div class="projects-grid">
+        <!-- Project 1 -->
+        <div class="project-card" data-category="hpc ai">
+          <div class="project-media">
+            <!-- Animated graphic for HPC regression testing -->
+            <img src="images/aion_performance.png" alt=" HPC regression testing of Aion demo" />
+          </div>
+          <div class="project-content">
+            <h3 class="project-title">HPC Regression Testing of MPI Communication</h3>
+            <p class="project-description">An automated regression testing suite to validate and monitor MPI communication performance on HPC clusters using ReFrame and OSU Micro‑Benchmarks. Identified performance anomalies and optimized software stacks, ensuring stable, high‑performance communication fabric.</p>
+            <a href="https://github.com/JabinTasnimUrmy/HPC_OMB_Regression_Tests" target="_blank" class="project-link">View on GitHub</a>
+          </div>
+        </div>
+        <!-- Project 2 -->
+        <div class="project-card" data-category="ai devops">
+          <div class="project-media">
+            <!-- Embedded demo GIF for RepoFinder AI -->
+            <img src="images/Repofinder_chatbot.png" alt="RepoFinder AI demo" />
+          </div>
+          <div class="project-content">
+            <h3 class="project-title">RepoFinder&nbsp;AI: Intelligent GitHub Project Discovery</h3>
+            <p class="project-description">A full‑stack search application that uses a dual‑AI pipeline — a Llama‑based reasoning agent and a Sentence Transformer — to translate natural language ideas into precise queries and discover relevant GitHub repositories.</p>
+            <a href="https://github.com/JabinTasnimUrmy/my-projects/tree/main/repofinder-chatbot" target="_blank" class="project-link">View on GitHub</a>
+          </div>
+        </div>
+        <!-- Project 3 -->
+        <div class="project-card" data-category="ai">
+          <div class="project-media">
+            <!-- Animated lip-reading equalizer -->
+            <img src="images/Lip_reading.jpg" alt="lip-reading demo" />
+              <span></span><span></span><span></span>
+            
+          </div>
+          <div class="project-content">
+            <h3 class="project-title">Real‑Time Silent Speech Recognition</h3>
+            <p class="project-description">Designed a custom CNN+LSTM architecture in PyTorch to translate live lip movements into text in real‑time. Implemented CTC loss, data preprocessing and end‑to‑end deployment for a complete lip‑reading system.</p>
+            <a href="https://github.com/JabinTasnimUrmy/my-projects/tree/main/lip_reading_project" target="_blank" class="project-link">View on GitHub</a>
+          </div>
+        </div>
+        <!-- Project 4 -->
+        <div class="project-card" data-category="ai">
+          <div class="project-media">
+            <!-- Embedded demo GIF for Violence Detection -->
+            <img src="videos/violence-demo.gif" alt="Violence Detection demo" />
+          </div>
+          <div class="project-content">
+            <h3 class="project-title">Real‑Time Violence Detection via Spatio‑Temporal Deep Learning</h3>
+            <p class="project-description">Fine‑tuned a state‑of‑the‑art R(2+1)D‑18 model to detect violent actions in video streams. Engineered data pipelines and training strategies to overcome overfitting and numerical instability, delivering real‑time inference.</p>
+            <a href="https://github.com/JabinTasnimUrmy/my-projects/tree/main/violence-detector" target="_blank" class="project-link">View on GitHub</a>
+          </div>
+        </div>
+        <!-- Additional projects can be added here -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience Section -->
+  <section id="experience" class="section experience">
+    <div class="container">
+      <h2 class="section-title">Experience</h2>
+      <div class="timeline-company">
+        <!-- Jul 2025 – Present: API Integration & Dataflow Automation Assistant -->
+        <div class="timeline-item">
+          <span class="timeline-date">Jul&nbsp;2025&nbsp;–&nbsp;Present</span>
+          <div class="timeline-content">
+            <img src="images/snt.jpg" alt="SnT logo" class="company-logo" />
+            <h3 class="timeline-title">API Integration &amp; Dataflow Automation Assistant</h3>
+            <a href="https://www.uni.lu/snt-en/">SnT – Interdisciplinary Centre for Security, Reliability &amp;  Trust</a>
+            <p class="timeline-responsibilities">Facilitated the integration and sustained maintenance of APIs to support efficient system operations. Implemented revised disclosure forms, automated dataflows to reduce manual workload, and maintained IP documentation while assisting with FOSS compliance pipelines. Collaborated closely with the SnT team to streamline processes and support technology transfer activities.</p>
+          </div>
+        </div>
+        <!-- Mar 2025 – Jul 2025: IP Database Assistant -->
+        <div class="timeline-item">
+          <span class="timeline-date">Mar&nbsp;2025&nbsp;–&nbsp;Jul&nbsp;2025</span>
+          <div class="timeline-content">
+            <img src="images/snt.jpg" alt="SnT logo" class="company-logo" />
+            <h3 class="timeline-title">IP Database Assistant</h3>
+            <a href="https://www.uni.lu/snt-en/">SnT – Interdisciplinary Centre for Security, Reliability &amp;  Trust</a>
+            <p class="timeline-responsibilities">Maintained and updated the IP asset database to support technology transfer operations. Acted as the first point of contact for researchers submitting IP notifications, reviewed and processed disclosures and annexes, ensured data integrity and compliance with internal IP procedures, and collaborated with technology transfer officers to resolve complex queries.</p>
+          </div>
+        </div>
+        <!-- Nov 2024 – Dec 2024: Research Support -->
+        <div class="timeline-item">
+          <span class="timeline-date">Nov&nbsp;2024&nbsp;–&nbsp;Dec&nbsp;2024</span>
+          <div class="timeline-content">
+            <img src="images/unilu.png" alt="UniLu logo" class="company-logo" />
+            <h3 class="timeline-title">Research Support – Metrics Evaluation</h3>
+            <a href="https://www.uni.lu/en/">University of Luxembourg</a>
+            <p class="timeline-responsibilities"></p>>Assisted in research projects related to metrics evaluation in Python. Tested and validated command‑line tool functionalities, provided feedback to enhance functionality, and helped improve documentation for a better user experience.</p>          </div>
+        </div>
+        <!-- Nov 2023 – Apr 2024: Search Engine Optimization Expert -->
+        <div class="timeline-item">
+          <span class="timeline-date">Nov&nbsp;2023&nbsp;–&nbsp;Apr&nbsp;2024</span>
+          <div class="timeline-content">
+            <img src="images/bizcope.png" alt="Bizcope logo" class="company-logo" />
+            <h3 class="timeline-title">Search Engine Optimization Expert</h3>
+            <a href="https://www.bizcope.com/">Bizcope&nbsp;BD</a>
+            <p class="timeline-responsibilities">Conducted comprehensive keyword research, executed on‑page SEO strategies and technical audits to enhance client website rankings. Collaborated with content and development teams to align SEO best practices and monitored performance metrics for continuous improvement.</p>
+          </div>
+        </div>
+        <!-- Sep 2021 – May 2023: Undergraduate Teaching Assistant -->
+        <div class="timeline-item">
+          <span class="timeline-date">Sep&nbsp;2021&nbsp;–&nbsp;May&nbsp;2023</span>
+          <div class="timeline-content">
+            <img src="images/nsu.png" alt="NSU logo" class="company-logo" />
+            <h2 class="timeline-title">Undergraduate Teaching Assistant</h2>
+            <!--<p class="timeline-company">North&nbsp;South University</p>-->
+            <a href="https://www.northsouth.edu/">North&nbsp;South&nbsp;University</a>
+            <p class="timeline-responsibilities">Conducted tutorials and lab sessions for programming courses such as C, C++ and Data&nbsp;Structures &amp; Algorithms. Graded assignments, mentored students and helped design course materials and assessments.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education Section -->
+  <section id="education" class="section education">
+    <div class="container">
+      <h2 class="section-title">Education</h2>
+      <div class="edu-item">
+        <span class="edu-date">2024&nbsp;–&nbsp;Present</span>
+        <img src="images/unilu.png" alt="UniLu logo" class="company-logo" />
+        <h2 class="edu-title">M.Sc. High‑Performance Computing</h2>
+        <a href="https://www.uni.lu/en/">University&nbsp;of&nbsp;Luxembourg</a>
+        <ul class="edu-details">
+          <li>Currently in the third semester of the HPC programme.</li>
+          <li>Key learnings from courses till date: 
+          <a href="https://www.uni.lu/fstm-en/study-programs/master-in-high-performance-computing/programme/">Course Deatils</a>
+          </li>
+          
+        </ul>
+      </div>
+      <div class="edu-item">
+        <span class="edu-date">2020&nbsp;–&nbsp;2023</span>
+        <img src="images/nsu.png" alt="NSU logo" class="company-logo" />
+        <h2 class="edu-title">B.Sc. Computer Science &amp; Engineering</h2>
+        <a href="https://www.northsouth.edu/">North&nbsp;South&nbsp;University</a>
+        <ul class="edu-details">
+          <li>Graduated with <strong>Magna Cum Laude</strong> Distinction, ranked amongst the top of the class.</li>
+          <li>Active member of the <strong>NSU Problem Solvers</strong> club as a sports programmer, participating in competitive programming contests.</li>
+          <li>Key coursework included data structures and algorithms, operating systems, database systems, software engineering, computer networks and machine learning. <a href="https://ece.northsouth.edu/undergraduate/academics/programs/bs-cse/">Course Deatils</a></li>
+          <li>Served as an <strong>Undergraduate Teaching Assistant (UTA)</strong> for C, C++ and data structures, tutoring students, grading assignments and developing course materials.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section contact">
+    <div class="container">
+      <h2 class="section-title">Get in Touch</h2>
+      <p>If you’d like to collaborate, discuss an internship opportunity or just say hello, feel free to reach out!</p>
+      <div class="contact-links">
+        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=jabintasnimurmy23@gmail.com" target="_blank" class="contact-link"><ion-icon name="mail-outline"></ion-icon> Email </a>
+        <a href="https://www.linkedin.com/in/jabin-tasnim-khan-urmy" target="_blank" class="contact-link"><ion-icon name="logo-linkedin"></ion-icon> LinkedIn</a>
+        <a href="https://github.com/JabinTasnimUrmy" target="_blank" class="contact-link"><ion-icon name="logo-github"></ion-icon> GitHub</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2025 Jabin Tasnim Urmy. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
