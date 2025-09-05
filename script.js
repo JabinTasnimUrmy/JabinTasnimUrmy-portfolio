@@ -200,3 +200,17 @@ if (emailLink) {
     window.location.href = emailLink.href;
   });
 }
+
+// About Me read-more toggle
+const aboutToggle = document.getElementById('about-toggle');
+const aboutExtra  = document.getElementById('about-extra');
+
+if (aboutToggle && aboutExtra) {
+  aboutToggle.addEventListener('click', () => {
+    const isHidden = aboutExtra.style.display === 'none';
+    aboutExtra.style.display = isHidden ? 'block' : 'none';
+    aboutToggle.textContent  = isHidden ? 'Read less' : 'Read more';
+    aboutToggle.setAttribute('aria-expanded', String(isHidden));
+  });
+}
+
