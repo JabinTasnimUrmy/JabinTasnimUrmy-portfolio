@@ -35,7 +35,7 @@ body {
   /* Rich gradient background spanning the entire page */
   background: linear-gradient(180deg, var(--gradient-start), var(--gradient-end));
   color: var(--color-text);
-  line-height: 1.6;
+  line-height: 1.65;
   overflow-x: hidden;
 }
 
@@ -206,8 +206,9 @@ a:hover {
  *----------------------------------------------------------------------------*/
 .hero-image-wrapper {
   position: relative;
-  width: 280px;
-  height: 280px;
+  width: min(45vw, 280px);   /* scales down on small screens */
+  height: auto;
+  aspect-ratio: 1 / 1;       /* keeps it square */
   flex-shrink: 0;
 }
 
@@ -343,9 +344,10 @@ a:hover {
 
 /* Services section */
 .services .service-grid {
-  display: grid;
-  gap: 2rem;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
 }
 .service-card {
   background: var(--glass-bg);
@@ -354,8 +356,9 @@ a:hover {
   border-radius: var(--radius);
   box-shadow: var(--shadow);
   /*backdrop-filter: blur(12px);*/
-  text-align: center;
   transition: transform 0.3s ease;
+  
+
 }
 .service-card:hover {
   transform: translateY(-4px);
@@ -425,7 +428,7 @@ a:hover {
 /* New about layout */
 .about-container {
   display: flex;
-  align-items: center;
+  align-items: bottom;
   justify-content: space-between;
   gap: 2rem;
   padding: 2rem;
@@ -443,7 +446,7 @@ a:hover {
   flex: 1;
   font-size: 1rem;
   color: var(--color-muted);
-  line-height: 1.4;
+  line-height: 1.5;
 }
 .about-content p {
   margin-bottom: 1rem;
@@ -523,6 +526,7 @@ a:hover {
 .company-logo {
   width: 40px;
   height: 40px;
+  margin-top: 1.5rem;
   margin-bottom: 0.5rem;
 }
 .company-logo ion-icon {
@@ -794,7 +798,7 @@ a:hover {
 .timeline-date {
   font-weight: 600;
   color: var(--color-accent);
-  margin-bottom: 0.25rem;
+  
 }
 
 .timeline-title {
@@ -813,6 +817,7 @@ a:hover {
 
 .timeline-responsibilities {
   color: var(--color-muted);
+  margin-top: 0.5rem;
   margin-bottom: 0.5rem;
 }
 
