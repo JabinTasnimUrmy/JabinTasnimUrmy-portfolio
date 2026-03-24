@@ -66,6 +66,7 @@
         <li><a href="#skills">Skills</a></li>
         <li><a href="#services">Services</a></li>
         <li><a href="#projects">Projects</a></li>
+        <li><a href="#strengths">Strengths</a></li>
         <li><a href="#experience">Experience</a></li>
         <li><a href="#education">Education</a></li>
         <li><a href="#contact">Contact</a></li>
@@ -98,11 +99,11 @@
         </div>
         <div class="hero-stats">
           <div class="counter-item">
-            <span class="counter-number" data-target="2">0</span>
+            <span class="counter-number" data-target="3">0</span>
             <span class="counter-label">Years&nbsp;Experience</span>
           </div>
           <div class="counter-item">
-            <span class="counter-number" data-target="20">0</span>
+            <span class="counter-number" data-target="25">0</span>
             <span class="counter-label">Major&nbsp;Projects</span>
           </div>
           <div class="counter-item">
@@ -303,70 +304,441 @@
     </div>
   </section>
 
-  <!-- Projects Section -->
-  <section id="projects" class="section projects">
-    <div class="container">
-      <h2 class="section-title">Projects</h2>
-      <div class="filters">
-        <button class="filter-btn active" data-filter="all">All</button>
-        <button class="filter-btn" data-filter="hpc">HPC</button>
-        <button class="filter-btn" data-filter="ai">AI / ML</button>
-        <button class="filter-btn" data-filter="full">Full-Stack</button>
+    <!-- Projects Section -->
+<section id="projects" class="section projects">
+  <div class="container">
+    <h2 class="section-title">Projects</h2>
+    <div class="filters">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="hpc">HPC</button>
+      <button class="filter-btn" data-filter="ai">AI / ML</button>
+      <button class="filter-btn" data-filter="full">Full-Stack</button>
+      <button class="filter-btn" data-filter="DevOps">DevOps</button>
+      <button class="filter-btn" data-filter="bigdata">Big Data</button>
+    </div>
+
+    <div class="projects-grid">
+      <!-- Public Project 1 -->
+      <div class="project-card" data-category="hpc">
+        <div class="project-media">
+          <img src="images/aion_performance.png" alt="HPC regression testing of Aion demo" />
+        </div>
+        <div class="project-content">
+          <h3 class="project-title">HPC Regression Testing of MPI Communication</h3>
+          <p class="project-description">
+            An automated regression testing suite to validate and monitor MPI communication performance on HPC clusters using ReFrame and OSU Micro-Benchmarks. Identified performance anomalies and optimized software stacks, ensuring stable, high-performance communication fabric.
+          </p>
+          <a href="https://github.com/JabinTasnimUrmy/HPC_OMB_Regression_Tests" target="_blank" class="project-link">View on GitHub</a>
+        </div>
       </div>
-      <div class="projects-grid">
-        <!-- Project 1 -->
-        <div class="project-card" data-category="hpc">
-          <div class="project-media">
-            <!-- Animated graphic for HPC regression testing -->
-            <img src="images/aion_performance.png" alt=" HPC regression testing of Aion demo" />
-          </div>
-          <div class="project-content">
-            <h3 class="project-title">HPC Regression Testing of MPI Communication</h3>
-            <p class="project-description">An automated regression testing suite to validate and monitor MPI communication performance on HPC clusters using ReFrame and OSU Micro‑Benchmarks. Identified performance anomalies and optimized software stacks, ensuring stable, high‑performance communication fabric.</p>
-            <a href="https://github.com/JabinTasnimUrmy/HPC_OMB_Regression_Tests" target="_blank" class="project-link">View on GitHub</a>
+
+      <!-- Public Project 2 -->
+      <div class="project-card" data-category="ai">
+        <div class="project-media">
+          <img src="videos/violence-demo.gif" alt="Violence Detection demo" />
+        </div>
+        <div class="project-content">
+          <h3 class="project-title">Real-Time Violence Detection via Spatio-Temporal Deep Learning</h3>
+          <p class="project-description">
+            Fine-tuned a state-of-the-art R(2+1)D-18 model to detect violent actions in video streams. Engineered data pipelines and training strategies to overcome overfitting and numerical instability, delivering real-time inference.
+          </p>
+          <a href="https://github.com/JabinTasnimUrmy/my-projects/tree/main/violence-detector" target="_blank" class="project-link">View on GitHub</a>
+        </div>
+      </div>
+
+      <!-- Public Project 3 -->
+      <div class="project-card" data-category="ai">
+        <div class="project-media">
+          <img src="images/Lip_reading.jpg" alt="Lip-reading demo" />
+        </div>
+        <div class="project-content">
+          <h3 class="project-title">Real-Time Silent Speech Recognition</h3>
+          <p class="project-description">
+            Designed a custom CNN+LSTM architecture in PyTorch to translate live lip movements into text in real-time. Implemented CTC loss, data preprocessing, and end-to-end deployment for a complete lip-reading system.
+          </p>
+          <a href="https://github.com/JabinTasnimUrmy/my-projects/tree/main/lip_reading_project" target="_blank" class="project-link">View on GitHub</a>
+        </div>
+      </div>
+
+      <!-- Public Project 4 -->
+      <div class="project-card" data-category="full">
+        <div class="project-media">
+          <img src="images/Repofinder_chatbot.png" alt="RepoFinder AI demo" />
+        </div>
+        <div class="project-content">
+          <h3 class="project-title">RepoFinder AI: Intelligent GitHub Project Discovery</h3>
+          <p class="project-description">
+            A full-stack search application that uses a dual-AI pipeline — a Llama-based reasoning agent and a Sentence Transformer — to translate natural language ideas into precise queries and discover relevant GitHub repositories.
+          </p>
+          <a href="https://github.com/JabinTasnimUrmy/my-projects/tree/main/repofinder-chatbot" target="_blank" class="project-link">View on GitHub</a>
+        </div>
+      </div>
+
+      <!-- Public Project 5 -->
+      <div class="project-card" data-category="ai">
+        <div class="project-media">
+          <img src="images/spacecraft.png" alt="Spacecraft Detection image" />
+        </div>
+        <div class="project-content">
+          <h3 class="project-title">Spacecraft Recognition – Detection &amp; Segmentation</h3>
+          <p class="project-description">
+            Developed a two-stage computer vision pipeline for the SPARK 2024 challenge, combining YOLO11-Small detection with SegFormer-B1 segmentation to identify spacecraft body and solar panels in synthetic space imagery.
+          </p>
+          <a href="https://github.com/JabinTasnimUrmy/spacecraft_eta25/tree/stefano" target="_blank" class="project-link">View on GitHub</a>
+        </div>
+      </div>
+
+      <!-- Public Project 6 -->
+      <div class="project-card" data-category="full">
+        <div class="project-media">
+          <img src="videos/demo.gif" alt="Housing data visualization image" />
+        </div>
+        <div class="project-content">
+          <h3 class="project-title">Housing Data Visualization</h3>
+          <p class="project-description">
+            Built an interactive data visualization dashboard using React and D3.js to explore housing market data across multiple dimensions. Implemented linked visualizations with real-time brushing and selection for intuitive pattern analysis.
+          </p>
+          <a href="https://github.com/JabinTasnimUrmy/Housing-Data-Interactive-Visualization#" target="_blank" class="project-link">View on GitHub</a>
+        </div>
+      </div>
+
+      <!-- Public Project 7 -->
+      <div class="project-card" data-category="DevOps">
+        <div class="project-media">
+          <img src="images/image.png" alt="CI/CD pipeline image" />
+        </div>
+        <div class="project-content">
+          <h3 class="project-title">End-to-End CI/CD Pipeline for Full-Stack Application</h3>
+          <p class="project-description">
+            Designed and implemented a complete CI/CD pipeline for a full-stack web application using GitLab, Docker, and Ansible. Automated build, testing, containerization, and deployment across development, staging, and production environments.
+          </p>
+          <a href="https://github.com/JabinTasnimUrmy/Software_Development_Environments_Course_Project_CI-CD_Pipeline_E4L" target="_blank" class="project-link">View on GitHub</a>
+        </div>
+      </div>
+
+      <!-- Public Project 8 -->
+      <div class="project-card" data-category="DevOps">
+        <div class="project-media">
+          <img src="images/image-2.png" alt="GitLab infrastructure automation image" />
+        </div>
+        <div class="project-content">
+          <h3 class="project-title">GitLab CI/CD Infrastructure Automation</h3>
+          <p class="project-description">
+            Built an end-to-end DevOps project that provisions a self-hosted GitLab server with Vagrant and Ansible and automates a 4-stage CI/CD pipeline for a Java Maven application using GitLab Runner and Docker.
+          </p>
+          <a href="https://github.com/JabinTasnimUrmy/gitlab-ci-infrastructure-automation" target="_blank" class="project-link">View on GitHub</a>
+        </div>
+      </div>
+
+      <!-- Public Project 9 -->
+      <div class="project-card" data-category="full">
+        <div class="project-media">
+          <img src="images/image (1).png" alt="VAST Challenge visual analytics image" />
+        </div>
+        <div class="project-content">
+          <h3 class="project-title">VAST Challenge 2022 – Visual Analytics Platform</h3>
+          <p class="project-description">
+            Built a full-stack visual analytics application for VAST Challenge 2022 using a D3.js frontend, Node.js/Express backend, and PostgreSQL/PostGIS database to explore complex urban data through linked interactive views.
+          </p>
+          <a href="https://github.com/JabinTasnimUrmy/VAST-Challenge-2022-MC3-Project/tree/main" target="_blank" class="project-link">View on GitHub</a>
+        </div>
+      </div>
+
+      <!-- Private Project 1 -->
+      <div class="project-card" data-category="bigdata">
+        <div class="project-media private-minimal">
+          <div class="private-minimal-text">
+            <h4>Confidential Project</h4>
+            <p>Available upon request</p>
           </div>
         </div>
-        <!-- Project 2 -->
-        <div class="project-card" data-category="ai">
-          <div class="project-media">
-            <!-- Embedded demo GIF for Violence Detection -->
-            <img src="videos/violence-demo.gif" alt="Violence Detection demo" />
-          </div>
-          <div class="project-content">
-            <h3 class="project-title">Real‑Time Violence Detection via Spatio‑Temporal Deep Learning</h3>
-            <p class="project-description">Fine‑tuned a state‑of‑the‑art R(2+1)D‑18 model to detect violent actions in video streams. Engineered data pipelines and training strategies to overcome overfitting and numerical instability, delivering real‑time inference.</p>
-            <a href="https://github.com/JabinTasnimUrmy/my-projects/tree/main/violence-detector" target="_blank" class="project-link">View on GitHub</a>
+        <div class="project-content">
+          <h3 class="project-title">Extended Word Counting with Hadoop MapReduce</h3>
+          <p class="project-description">Built and benchmarked custom MapReduce jobs in Java for large-scale text processing, including regex-based filtering and performance evaluation on HPC clusters.</p>
+          <span class="project-link private-link">Private Repository</span>
+        </div>
+      </div>
+
+      <!-- Private Project 2 -->
+      <div class="project-card" data-category="bigdata">
+        <div class="project-media private-minimal">
+          <div class="private-minimal-text">
+            <h4>Confidential Project</h4>
+            <p>Available upon request</p>
           </div>
         </div>
-        <!-- Project 3 -->
-        <div class="project-card" data-category="ai">
-          <div class="project-media">
-            <!-- Animated lip-reading equalizer -->
-            <img src="images/Lip_reading.jpg" alt="lip-reading demo" />
-          </div>
-          <div class="project-content">
-            <h3 class="project-title">Real‑Time Silent Speech Recognition</h3>
-            <p class="project-description">Designed a custom CNN+LSTM architecture in PyTorch to translate live lip movements into text in real‑time. Implemented CTC loss, data preprocessing and end‑to‑end deployment for a complete lip‑reading system.</p>
-            <a href="https://github.com/JabinTasnimUrmy/my-projects/tree/main/lip_reading_project" target="_blank" class="project-link">View on GitHub</a>
+        <div class="project-content">
+          <h3 class="project-title">Word &amp; Pair Counting with Spark RDDs</h3>
+          <p class="project-description">Reimplemented text analytics using Spark RDDs and Scala, leveraging in-memory computation to significantly improve performance over Hadoop-based approaches.</p>
+          <span class="project-link private-link">Private Repository</span>
+        </div>
+      </div>
+
+      <!-- Private Project 3 -->
+      <div class="project-card" data-category="bigdata">
+        <div class="project-media private-minimal">
+          <div class="private-minimal-text">
+            <h4>Confidential Project</h4>
+            <p>Available upon request</p>
           </div>
         </div>
-        <!-- Project 4 -->
-        <div class="project-card" data-category="full">
-          <div class="project-media">
-            <!-- Embedded demo GIF for RepoFinder AI -->
-            <img src="images/Repofinder_chatbot.png" alt="RepoFinder AI demo" />
-          </div>
-          <div class="project-content">
-            <h3 class="project-title">RepoFinder&nbsp;AI: Intelligent GitHub Project Discovery</h3>
-            <p class="project-description">A full‑stack search application that uses a dual‑AI pipeline — a Llama‑based reasoning agent and a Sentence Transformer — to translate natural language ideas into precise queries and discover relevant GitHub repositories.</p>
-            <a href="https://github.com/JabinTasnimUrmy/my-projects/tree/main/repofinder-chatbot" target="_blank" class="project-link">View on GitHub</a>
+        <div class="project-content">
+          <h3 class="project-title">Titanic Dataset Analysis with Spark SQL</h3>
+          <p class="project-description">Analyzed passenger data using Spark DataFrames and SQL, implementing custom UDAFs and performing statistical analysis on structured datasets.</p>
+          <span class="project-link private-link">Private Repository</span>
+        </div>
+      </div>
+
+      <!-- Private Project 4 -->
+      <div class="project-card" data-category="bigdata">
+        <div class="project-media private-minimal">
+          <div class="private-minimal-text">
+            <h4>Confidential Project</h4>
+            <p>Available upon request</p>
           </div>
         </div>
-        
-        <!-- Additional projects can be added here -->
+        <div class="project-content">
+          <h3 class="project-title">Marvel Social Network Graph Analysis</h3>
+          <p class="project-description">Constructed and analyzed a large-scale graph using Spark GraphX, applying PageRank and Connected Components to identify influential nodes and communities.</p>
+          <span class="project-link private-link">Private Repository</span>
+        </div>
+      </div>
+
+      <!-- Private Project 5 -->
+      <div class="project-card" data-category="bigdata">
+        <div class="project-media private-minimal">
+          <div class="private-minimal-text">
+            <h4>Confidential Project</h4>
+            <p>Available upon request</p>
+          </div>
+        </div>
+        <div class="project-content">
+          <h3 class="project-title">NYC Taxi Trips Geospatial Analysis</h3>
+          <p class="project-description">Processed large-scale geospatial data using Spark, performing borough-level analytics and anomaly detection on trip durations.</p>
+          <span class="project-link private-link">Private Repository</span>
+        </div>
+      </div>
+
+      <!-- Private Project 6 -->
+      <div class="project-card" data-category="bigdata">
+        <div class="project-media private-minimal">
+          <div class="private-minimal-text">
+            <h4>Confidential Project</h4>
+            <p>Available upon request</p>
+          </div>
+        </div>
+        <div class="project-content">
+          <h3 class="project-title">Financial Risk Analysis with Monte Carlo Simulation</h3>
+          <p class="project-description">Developed a distributed Monte Carlo simulation in Spark to compute financial risk metrics such as VaR and CVaR for stock portfolios.</p>
+          <span class="project-link private-link">Private Repository</span>
+        </div>
+      </div>
+
+      <!-- Private Project 7 -->
+      <div class="project-card" data-category="ai">
+        <div class="project-media private-minimal">
+          <div class="private-minimal-text">
+            <h4>Confidential Project</h4>
+            <p>Available upon request</p>
+          </div>
+        </div>
+        <div class="project-content">
+          <h3 class="project-title">Heart Disease Prediction (Classification)</h3>
+          <p class="project-description">Built a classification pipeline using Decision Trees and Random Forest with hyperparameter tuning via CrossValidator to predict heart disease risk.</p>
+          <span class="project-link private-link">Private Repository</span>
+        </div>
+      </div>
+
+      <!-- Private Project 8 -->
+      <div class="project-card" data-category="ai">
+        <div class="project-media private-minimal">
+          <div class="private-minimal-text">
+            <h4>Confidential Project</h4>
+            <p>Available upon request</p>
+          </div>
+        </div>
+        <div class="project-content">
+          <h3 class="project-title">Weather Prediction in Luxembourg (Regression)</h3>
+          <p class="project-description">Developed regression models using Spark MLlib to forecast temperature from time-series weather data with feature engineering and preprocessing.</p>
+          <span class="project-link private-link">Private Repository</span>
+        </div>
+      </div>
+
+      <!-- Private Project 9 -->
+      <div class="project-card" data-category="ai">
+        <div class="project-media private-minimal">
+          <div class="private-minimal-text">
+            <h4>Confidential Project</h4>
+            <p>Available upon request</p>
+          </div>
+        </div>
+        <div class="project-content">
+          <h3 class="project-title">Music Recommendation System (Collaborative Filtering)</h3>
+          <p class="project-description">Implemented an ALS-based recommender system with custom train/test splits and evaluated performance using AUC metrics.</p>
+          <span class="project-link private-link">Private Repository</span>
+        </div>
+      </div>
+
+      <!-- Private Project 10 -->
+      <div class="project-card" data-category="ai">
+        <div class="project-media private-minimal">
+          <div class="private-minimal-text">
+            <h4>Confidential Project</h4>
+            <p>Available upon request</p>
+          </div>
+        </div>
+        <div class="project-content">
+          <h3 class="project-title">Latent Semantic Analysis on Wikipedia</h3>
+          <p class="project-description">Performed topic modeling on 40K+ articles using LSA and cosine similarity to build a semantic document retrieval system.</p>
+          <span class="project-link private-link">Private Repository</span>
+        </div>
+      </div>
+
+      <!-- Private Project 11 -->
+      <div class="project-card" data-category="ai">
+        <div class="project-media private-minimal">
+          <div class="private-minimal-text">
+            <h4>Confidential Project</h4>
+            <p>Available upon request</p>
+          </div>
+        </div>
+        <div class="project-content">
+          <h3 class="project-title">Topic Modeling on Movie Plots</h3>
+          <p class="project-description">Applied NLP and LSA techniques on 134K movie plots, integrating metadata to enhance topic interpretation.</p>
+          <span class="project-link private-link">Private Repository</span>
+        </div>
+      </div>
+
+      <!-- Private Project 12 -->
+      <div class="project-card" data-category="ai">
+        <div class="project-media private-minimal">
+          <div class="private-minimal-text">
+            <h4>Confidential Project</h4>
+            <p>Available upon request</p>
+          </div>
+        </div>
+        <div class="project-content">
+          <h3 class="project-title">Outlier Detection on Sensor Data</h3>
+          <p class="project-description">Used K-Means clustering on 14M+ sensor records to detect anomalies and identify machine faults.</p>
+          <span class="project-link private-link">Private Repository</span>
+        </div>
+      </div>
+
+      <!-- Private Project 13 -->
+      <div class="project-card" data-category="hpc">
+        <div class="project-media private-minimal">
+          <div class="private-minimal-text">
+            <h4>Confidential Project</h4>
+            <p>Available upon request</p>
+          </div>
+        </div>
+        <div class="project-content">
+          <h3 class="project-title">Big Graph Processing with OpenMP</h3>
+          <p class="project-description">Implemented a hybrid parallel BFS algorithm with dynamic strategy switching, achieving high performance on massive graphs.</p>
+          <span class="project-link private-link">Private Repository</span>
+        </div>
+      </div>
+
+      <!-- Private Project 14 -->
+      <div class="project-card" data-category="hpc">
+        <div class="project-media private-minimal">
+          <div class="private-minimal-text">
+            <h4>Confidential Project</h4>
+            <p>Available upon request</p>
+          </div>
+        </div>
+        <div class="project-content">
+          <h3 class="project-title">Parallel Maze Pathfinding with MPI</h3>
+          <p class="project-description">Designed and benchmarked multiple MPI-based algorithms for distributed pathfinding, analyzing communication and scalability trade-offs.</p>
+          <span class="project-link private-link">Private Repository</span>
+        </div>
+      </div>
+
+      <!-- Private Project 15 -->
+      <div class="project-card" data-category="hpc">
+        <div class="project-media private-minimal">
+          <div class="private-minimal-text">
+            <h4>Confidential Project</h4>
+            <p>Available upon request</p>
+          </div>
+        </div>
+        <div class="project-content">
+          <h3 class="project-title">Parallel Prefix-Sum with CUDA</h3>
+          <p class="project-description">Developed a GPU-based prefix-sum algorithm and used it to build efficient parallel data processing primitives.</p>
+          <span class="project-link private-link">Private Repository</span>
+        </div>
+      </div>
+
+      <!-- Private Project 16 -->
+      <div class="project-card" data-category="hpc">
+        <div class="project-media private-minimal">
+          <div class="private-minimal-text">
+            <h4>Confidential Project</h4>
+            <p>Available upon request</p>
+          </div>
+        </div>
+        <div class="project-content">
+          <h3 class="project-title">Tiled Matrix Multiplication with CUDA</h3>
+          <p class="project-description">Optimized matrix multiplication using shared memory tiling in CUDA to significantly reduce memory latency and improve throughput.</p>
+          <span class="project-link private-link">Private Repository</span>
+        </div>
+      </div>
+
+      <!-- Private Project 17 -->
+      <div class="project-card" data-category="ai">
+        <div class="project-media private-minimal">
+          <div class="private-minimal-text">
+            <h4>Confidential Project</h4>
+            <p>Available upon request</p>
+          </div>
+        </div>
+        <div class="project-content">
+          <h3 class="project-title">Hand Raise Detection System (Real-Time CV)</h3>
+          <p class="project-description">Built a real-time detection system using OpenCV and MediaPipe to identify individuals raising hands, with custom heuristics and tracking logic.</p>
+          <span class="project-link private-link">Private Repository</span>
+        </div>
       </div>
     </div>
-  </section>
+  </div>
+</section>
+
+<!-- Professional Strengths Section --->
+<section id="strengths" class="section strengths">
+  <div class="container">
+    <h2 class="section-title">Professional Strengths</h2>
+    <div class="strengths-grid">
+      <div class="strength-card">
+        <h3>Stakeholder Communication</h3>
+        <p>I communicate clearly with technical and non-technical stakeholders, helping translate ideas, requirements, and feedback into actionable work.</p>
+      </div>
+
+      <div class="strength-card">
+        <h3>Technical Consultation</h3>
+        <p>I enjoy understanding user needs, clarifying problems, and guiding discussions toward practical technical solutions.</p>
+      </div>
+
+      <div class="strength-card">
+        <h3>Cross-Functional Collaboration</h3>
+        <p>I work comfortably across research, operations, and engineering contexts, coordinating with different teams to keep work aligned and moving forward.</p>
+      </div>
+
+      <div class="strength-card">
+        <h3>Presentation & Documentation</h3>
+        <p>I can explain technical concepts in a structured way, present work clearly, and produce documentation that improves understanding and execution.</p>
+      </div>
+
+      <div class="strength-card">
+        <h3>Ownership & Reliability</h3>
+        <p>I take responsibility for assigned work, follow through carefully, and focus on delivering tasks with consistency, accuracy, and professionalism.</p>
+      </div>
+
+      <div class="strength-card">
+        <h3>Problem Framing</h3>
+        <p>I am good at listening, identifying the core issue behind a request, and helping connect the right people, tools, and next steps to solve it.</p>
+      </div>
+    </div>
+  </div>
+</section>
 
   <!-- Experience Section --->
   <section id="experience" class="section experience">
@@ -375,13 +747,41 @@
       <div class="timeline-company">
         <!-- Jul 2025 – Sep 2025: API Integration & Dataflow Automation Assistant -->
         <div class="timeline-item">
-          <span class="timeline-date">Sept&nbsp;2025&nbsp;–&nbsp;Present</span> 
+          <span class="timeline-date">Mar&nbsp;2026&nbsp;–&nbsp;Aug&nbsp;2026</span> 
+          <div class="timeline-content">
+            <img src="images/snt.jpg" alt="SnT logo" class="company-logo" />
+            <h3 class="timeline-title">Researcher</h3>
+            <p>Intern</p>
+            <h4 class="timeline-title">Supervised by Prof. Grégoire Danoy</h4>
+            <a href="https://www.uni.lu/snt-en/research-groups/pcog/">Parallel Computing and Optimisation (PCOG) , SnT – Interdisciplinary Centre for Security, Reliability &amp;  Trust</a>
+            <p class="timeline-responsibilities">
+• Designing swarm-based metaheuristics for an advanced Pickup and Delivery Problem (PDP) with vehicle transfers and electric vehicle constraints.<br><br>
+
+• Developing high-performance implementations in C++ and CUDA to accelerate large-scale optimization using GPU parallelism on HPC systems.<br><br>
+
+• Modeling dynamic and large-scale routing scenarios, focusing on efficient exploration of complex solution spaces.<br><br>
+
+• Evaluating scalability and performance on HPC infrastructure to support next-generation sustainable logistics systems.
+</p>
+          </div>
+        </div>
+        <!-- Jul 2025 – Sep 2025: API Integration & Dataflow Automation Assistant -->
+        <div class="timeline-item">
+          <span class="timeline-date">Sept&nbsp;2025&nbsp;–&nbsp;Feb&nbsp;2025</span> 
           <div class="timeline-content">
             <img src="images/snt.jpg" alt="SnT logo" class="company-logo" />
             <h3 class="timeline-title">Innovation &amp; Data Support Assistant</h3>
-            <p>tudent Employee</p>
+            <p>Student Employee</p>
             <a href="https://www.uni.lu/snt-en/">SnT – Interdisciplinary Centre for Security, Reliability &amp;  Trust</a>
-            <p class="timeline-responsibilities">Helped streamline workflows by improving documentation, triaging requests, and contributing to process automation and data validation. Supported the Technology Transfer Office by maintaining IP databases, processing disclosure forms, and coordinating compliance workflows.</p>
+            <p class="timeline-responsibilities">
+• Streamlined internal workflows by improving documentation, triaging requests, and supporting process automation.<br><br>
+
+• Maintained and validated IP databases, ensuring data accuracy and consistency across systems.<br><br>
+
+• Processed disclosure forms and supported compliance workflows within the Technology Transfer Office.<br><br>
+
+• Collaborated with cross-functional teams to improve operational efficiency and data handling processes.
+</p>
           </div>
         </div>
         <!-- Jul 2025 – Sep 2025: API Integration & Dataflow Automation Assistant -->
@@ -392,7 +792,15 @@
             <h3 class="timeline-title">API Integration &amp; Dataflow Automation Assistant</h3>
             <p>Seasonal Student Employee</p>
             <a href="https://www.uni.lu/snt-en/">SnT – Interdisciplinary Centre for Security, Reliability &amp;  Trust</a>
-            <p class="timeline-responsibilities">Facilitated the integration and sustained maintenance of APIs to support efficient system operations. Implemented revised disclosure forms, automated dataflows to reduce manual workload, and maintained IP documentation while assisting with FOSS compliance pipelines. Collaborated closely with the SnT team to streamline processes and support technology transfer activities.</p>
+            <p class="timeline-responsibilities">
+• Integrated and maintained APIs to support efficient system operations and data exchange.<br><br>
+
+• Automated dataflows and reduced manual workload through scripting and workflow optimization.<br><br>
+
+• Maintained IP documentation and supported FOSS compliance pipelines.<br><br>
+
+• Collaborated with internal teams to streamline processes and improve system reliability.
+</p>
           </div>
         </div>
         <!-- Mar 2025 – Jul 2025: IP Database Assistant -->
@@ -403,7 +811,15 @@
             <h3 class="timeline-title">IP Database Assistant</h3>
             <p>Student Employee</p>
             <a href="https://www.uni.lu/snt-en/">SnT – Interdisciplinary Centre for Security, Reliability &amp;  Trust</a>
-            <p class="timeline-responsibilities">Maintained and updated the IP asset database to support technology transfer operations. Acted as the first point of contact for researchers submitting IP notifications, reviewed and processed disclosures and annexes, ensured data integrity and compliance with internal IP procedures, and collaborated with technology transfer officers to resolve complex queries.</p>
+            <p class="timeline-responsibilities">
+• Maintained and updated IP asset databases to support technology transfer operations.<br><br>
+
+• Reviewed and processed disclosure submissions, ensuring compliance with internal procedures.<br><br>
+
+• Acted as a primary point of contact for researchers submitting IP-related documentation.<br><br>
+
+• Ensured data integrity and resolved database inconsistencies in collaboration with stakeholders.
+</p>
           </div>
         </div>
         <!-- Nov 2024 – Dec 2024: Research Support -->
@@ -414,7 +830,13 @@
             <h3 class="timeline-title">Research Support – Metrics Evaluation</h3>
             <p>Student Employee</p>
             <a href="https://www.uni.lu/en/">University of Luxembourg</a>
-            <p class="timeline-responsibilities">Assisted in research projects related to metrics evaluation in Python. Tested and validated command‑line tool functionalities, provided feedback to enhance functionality, and helped improve documentation for a better user experience.</p>
+            <p class="timeline-responsibilities">
+• Assisted in evaluating and validating research metrics using Python-based tools.<br><br>
+
+• Tested and improved command-line tool functionality through systematic validation.<br><br>
+
+• Provided feedback to enhance usability and contributed to improving documentation quality.
+</p>
           </div>
         </div>
 
@@ -426,7 +848,15 @@
             <h3 class="timeline-title">Search Engine Optimization Expert</h3>
             <p>Full-time Employee</p>
             <a href="https://www.bizcope.com/">Bizcope&nbsp;BD</a>
-            <p class="timeline-responsibilities">Conducted comprehensive keyword research, executed on‑page SEO strategies and technical audits to enhance client website rankings. Collaborated with content and development teams to align SEO best practices and monitored performance metrics for continuous improvement.</p>
+            <p class="timeline-responsibilities">
+• Conducted keyword research and implemented on-page SEO strategies to improve search rankings.<br><br>
+
+• Performed technical SEO audits and optimized website structure and performance.<br><br>
+
+• Collaborated with content and development teams to align SEO best practices.<br><br>
+
+• Monitored performance metrics and continuously improved SEO strategies.
+</p>
           </div>
         </div>
         <!-- Sep 2021 – May 2023: Undergraduate Teaching Assistant -->
@@ -436,9 +866,17 @@
             <img src="images/nsu.png" alt="NSU logo" class="company-logo" />
             <h2 class="timeline-title">Undergraduate Teaching Assistant</h2>
             <!--<p class="timeline-company">North&nbsp;South University</p>-->
-            <p><p> Student Employee</p></p>
+            <p> Student Employee</p>
             <a href="https://www.northsouth.edu/">North&nbsp;South&nbsp;University</a>
-            <p class="timeline-responsibilities">Conducted tutorials and lab sessions for programming courses such as C, C++ and Data&nbsp;Structures &amp; Algorithms. Graded assignments, mentored students and helped design course materials and assessments.</p>
+            <p class="timeline-responsibilities">
+• Conducted tutorials and lab sessions for courses in C, C++, and Data Structures & Algorithms.<br><br>
+
+• Mentored students and provided academic support to strengthen problem-solving skills.<br><br>
+
+• Graded assignments and assisted in designing course materials and assessments.<br><br>
+
+• Supported faculty in delivering structured and effective programming education.
+</p>
           </div>
         </div>
       </div>
@@ -455,7 +893,8 @@
         <h2 class="edu-title">M.Sc. High‑Performance Computing</h2>
         <a href="https://www.uni.lu/en/">University&nbsp;of&nbsp;Luxembourg</a>
         <ul class="edu-details">
-          <li>Currently in the third semester of the HPC programme.</li>
+          <li>Currently in the fourth semester of the HPC programme.</li>
+          <li>Doing Mandatory Internship in the PCOG Research Group of SnT, Luxembourg</li>
           <li>Key learnings from courses till date: 
           <a href="https://www.uni.lu/fstm-en/study-programs/master-in-high-performance-computing/programme/">Course Deatils</a>
           </li>
@@ -484,23 +923,23 @@
       <p>If you’d like to collaborate, discuss an internship opportunity or just say hello, feel free to reach out!</p>
       <h3>Email: jabinurmy25@gmail.com</h3>
       <div class="contact-links">
-        <a id="email-link"
-   class="contact-link">
-        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=jabintasnimurmy23@gmail.com"
-   target="_blank" class="contact-link">
-  <ion-icon name="mail-outline"></ion-icon> Email
-</a>
- 
-        <a href="https://www.linkedin.com/in/jabin-tasnim-khan-urmy" target="_blank" class="contact-link"><ion-icon name="logo-linkedin"></ion-icon> LinkedIn</a>
-        <a href="https://github.com/JabinTasnimUrmy" target="_blank" class="contact-link"><ion-icon name="logo-github"></ion-icon> GitHub</a>
-      </div>
-    </div>
-  </section>
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=jabintasnimurmy23@gmail.com" target="_blank" class="contact-link">
+    <ion-icon name="mail-outline"></ion-icon> Email
+  </a>
+
+  <a href="https://www.linkedin.com/in/jabin-tasnim-khan-urmy" target="_blank" class="contact-link">
+    <ion-icon name="logo-linkedin"></ion-icon> LinkedIn
+  </a>
+
+  <a href="https://github.com/JabinTasnimUrmy" target="_blank" class="contact-link">
+    <ion-icon name="logo-github"></ion-icon> GitHub
+  </a>
+</div>
 
   <!-- Footer -->
   <footer class="footer">
     <div class="container">
-      <p>&copy; 2025 Jabin Tasnim Urmy. All rights reserved.</p>
+      <p>&copy; 2026 Jabin Tasnim Urmy. All rights reserved.</p>
     </div>
   </footer>
 
