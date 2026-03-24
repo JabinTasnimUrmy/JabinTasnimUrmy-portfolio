@@ -702,7 +702,7 @@ a:hover {
 /* Animated gradient placeholder for the HPC regression testing project */
 .animation-hpc {
   width: 100%;
-  height: 100%;
+  height: 110%;
   border-radius: var(--radius);
   background: linear-gradient(45deg, #8b5cf6, #3b82f6, #14b8a6, #eab308);
   background-size: 400% 400%;
@@ -1130,4 +1130,75 @@ a:hover {
   .hero-text h2,
   .hero-text .display-name,
   .hero-text .accent{font-size: 1.9rem;}
+}
+
+.private-minimal {
+  height: 180px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #0b1220, #101a2f);
+  border: 1px solid rgba(102, 242, 213, 0.18);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 20px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+}
+
+/* Private Projects CSS */
+
+.private-minimal-text h4 {
+  margin: 0 0 8px 0;
+  color: #ffffff;
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.private-minimal-text p {
+  margin: 0;
+  color: #66f2d5;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.private-link {
+  display: inline-block;
+  margin-top: 10px;
+  color: #66f2d5;
+  font-weight: 600;
+}
+
+/* Professional Strengths Section CSS */
+
+.strengths-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.strength-card {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(102, 242, 213, 0.14);
+  border-radius: 16px;
+  padding: 1.4rem;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.strength-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(102, 242, 213, 0.35);
+}
+
+.strength-card h3 {
+  font-size: 1.05rem;
+  color: #fff;
+  margin-bottom: 0.65rem;
+}
+
+.strength-card p {
+  color: rgba(255, 255, 255, 0.78);
+  line-height: 1.65;
+  font-size: 0.95rem;
 }
