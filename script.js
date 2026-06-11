@@ -150,7 +150,7 @@ document.addEventListener("mousemove", (e) => {
 // -- Animated Title Typing Effect --
 document.addEventListener('DOMContentLoaded', () => {
   const animatedTitle = document.getElementById('animated-title');
-  const titles = ['HPC Enthusiast', 'AI/ML Engineer', 'Software Engineer', 'DevOps Enthusiast'];
+  const titles = ['HPC & Infrastructure Engineer', 'AI/ML & Data Engineer', 'DevOps Engineer', 'Software Engineer', ];
   let titleIndex = 0;
   let charIndex = 0;
   let isDeleting = false;
