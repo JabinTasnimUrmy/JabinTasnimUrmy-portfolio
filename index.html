@@ -142,17 +142,17 @@
           <h3>Software Development & DevOps</h3>
           <p>Building robust Applications and APIs with Python, C++ and Java. Automating workflows with CI/CD pipelines, Docker and Kubernetes to ensure reliable, reproducible deployments.</p>
         </div>
-        <!-- Service 4: SEO & Web Development -->
-        <div class="service-card">
-          <ion-icon name="globe-outline"></ion-icon>
-          <h3>Web Development</h3>
-          <p>Creating responsive full‑stack web applications using Node.js, React and modern web technologies.</p>
-        </div>
         <!-- Service 3: DevOps & Backend -->
         <div class="service-card">
           <ion-icon name="code-slash-outline"></ion-icon>
           <h3>Data Analytics & Business Intelligence</h3>
           <p>Transforming raw data into actionable insights using Python, SQL, Power BI, Tableau, and Excel. Experienced in data cleaning, KPI reporting, dashboard development, ETL workflows, and large-scale analytics with Spark.</p>
+        </div>
+        <!-- Service 4: SEO & Web Development -->
+        <div class="service-card">
+          <ion-icon name="globe-outline"></ion-icon>
+          <h3>Web Development</h3>
+          <p>Creating responsive full‑stack web applications using Node.js, React and modern web technologies.</p>
         </div>
       </div>
     </div>
@@ -168,14 +168,14 @@
         </div>
         <div class="about-content">
           <p>
-            I’m a Master’s student in High-Performance Computing at the University of Luxembourg, working at the intersection of HPC, AI/ML, and cloud-native systems. My projects range from regression testing HPC clusters to AI applications like RepoFinder AI, real-time lip-reading, and spatio-temporal video analysis — bridging research with practical solutions.
+            I'm a software engineer completing a Master's in High-Performance Computing at the University of Luxembourg, working at the intersection of HPC, AI/ML, cloud, and data systems. I turn complex technical problems into software that performs reliably in practice.
           </p>
           <div id="about-extra" style="display: none;">
           <p>
-            On the engineering side, I design backend systems, APIs, and automation workflows using Python, C++, Java, Flask/FastAPI, SQL, and Git, applying DevOps practices, CI/CD, Docker, and distributed systems for performance and reliability. In AI/ML I work with PyTorch, TensorFlow, and Transformers, while in HPC I specialize in MPI, CUDA, OpenMP, and benchmarking tools like ReFrame and OSU.
+            At SnT, I develop and optimise C++ and Python software, focusing on parallel and GPU-accelerated computing, performance tuning, and automated testing and benchmarking. Earlier, across a year in data engineering and analytics, I built ETL pipelines and REST API integrations with Python and SQL, worked with Microsoft Azure, and delivered Power BI reporting for technical and non-technical stakeholders.
           </p>
           <p>
-            I enjoy tackling challenges with real impact — from improving HPC performance to building data-driven solutions for startups and driving innovation across finance, media, and cloud platforms.
+            On the AI side, I build applied systems rather than experiments, including RepoFinder AI, which combines an LLM reasoning agent with a RAG-style retrieval pipeline, and real-time computer vision models in PyTorch.
           </p>
           
           </div>
@@ -279,20 +279,6 @@
           </ul>
         </div>
 
-        <!-- Web Development and SEO -->
-
-        <div class="skill-category">
-          <h3><ion-icon name="speedometer-outline"></ion-icon>Web Development</h3>
-          <ul>
-              <li>HTML, CSS, &amp JS</li>
-              <li>Node.js, Express.js & React.js</li>
-              <li>FastAPI, RESTful API</li>
-              <li>SQL & NoSQL</li>
-              <li>PHP</li>
-              <li>Authentication</li>
-          </ul>
-        </div>
-
         <div class="skill-category">
           <h3><ion-icon name="speedometer-outline"></ion-icon>Data Analytics</h3>
           <ul>
@@ -305,6 +291,20 @@
               <li>ETL</li>
               <li>Tableau</li>
               <li>PostGIS / Geospatial analytics</li>
+          </ul>
+        </div>
+
+        <!-- Web Development and SEO -->
+
+        <div class="skill-category">
+          <h3><ion-icon name="speedometer-outline"></ion-icon>Web Development</h3>
+          <ul>
+              <li>HTML, CSS, &amp JS</li>
+              <li>Node.js, Express.js & React.js</li>
+              <li>FastAPI, RESTful API</li>
+              <li>SQL & NoSQL</li>
+              <li>PHP</li>
+              <li>Authentication</li>
           </ul>
         </div>
 
@@ -760,115 +760,113 @@
           <span class="timeline-date">Mar&nbsp;2026&nbsp;–&nbsp;Aug&nbsp;2026</span> 
           <div class="timeline-content">
             <img src="images/snt.jpg" alt="SnT logo" class="company-logo" />
-            <h3 class="timeline-title">Researcher</h3>
-            <p>Intern</p>
+            <h3 class="timeline-title">Software Development & Optimization Engineer</h3>
+            <p>Full-time</p>
             <h4 class="timeline-title">Supervised by Prof. Grégoire Danoy</h4>
             <a href="https://www.uni.lu/snt-en/research-groups/pcog/">Parallel Computing and Optimisation (PCOG) , SnT – Interdisciplinary Centre for Security, Reliability &amp;  Trust</a>
             <p class="timeline-responsibilities">
-• Designing and implemented a high-performance Metaheruistic Algorithm to solve a highly constrained, NP-hard variant of the Pickup and Delivery Problem with transfer involving multi-depot logistics, and time-sensitive intra-route transfers.<br><br>
+Description: Design, develop, test, and deliver performance-critical software in C++ and Python across the full development lifecycle, from requirements analysis through implementation, validation, automation, and documentation.<br><br>
 
-• Engineering dynamic constraint-handling logic to simultaneously manage continuous operational variables (partial EV charging durations, non-linear battery consumption) and discrete routing constraints, ensuring mathematically valid multi-vehicle synchronization, strict customer time-windows, and heterogeneous capacity limits across interconnected routes.<br><br>
+ • Designed and developed a production-quality optimisation solver in C++, translating complex business and technical requirements into structured, testable, and maintainable software architecture.<br><br>
 
-• Developing high-performance implementations in C++ and CUDA to accelerate large-scale optimization using GPU parallelism on HPC systems.<br><br>
+• Delivered a 26.5× performance improvement on 28 cores through multi-threaded parallelization (OpenMP), applying profiling and bottleneck analysis to identify and resolve computational constraints.<br><br>
 
-• Evaluating scalability and performance on HPC infrastructure to support next-generation sustainable logistics systems.
+• Implemented GPU-accelerated components using CUDA.<br><br>
+
+• Achieved 100% solution feasibility across all benchmark instances through systematic constraint handling, edge-case analysis, and rigorous validation.<br><br>
+
+• Executed a full architectural refactor verified as byte-identical to the original implementation, ensuring zero functional regression across the codebase.<br><br>
+
+• Built automated testing, benchmarking, and experiment pipelines, automating execution and parameter tuning across all configurable parameters to enable reproducible, repeatable results.<br><br>
+
+• Analysed large volumes of experimental output, comparing scenarios, identifying patterns and anomalies, and translating results into structured, actionable findings.<br><br>
+
+• Worked in Linux environments using Git version control, SLURM workload management, containerized and reproducible environments, and scripted automation (Python, Bash).<br><br>
+
+• Authored technical documentation, validation reports, and structured analyses for technical and non-technical stakeholders, supporting traceability, maintainability, and knowledge transfer.<br><br>
+
+• Collaborated within a research and engineering team, presenting progress and findings and incorporating iterative feedback.
 </p>
           </div>
         </div>
         <!-- Jul 2025 – Sep 2025: API Integration & Dataflow Automation Assistant -->
         <div class="timeline-item">
-          <span class="timeline-date">Sept&nbsp;2025&nbsp;–&nbsp;Feb&nbsp;2025</span> 
+          <span class="timeline-date">Mar&nbsp;2025&nbsp;–&nbsp;Feb&nbsp;2026</span> 
           <div class="timeline-content">
             <img src="images/snt.jpg" alt="SnT logo" class="company-logo" />
-            <h3 class="timeline-title">Innovation &amp; Data Support Assistant</h3>
-            <p>Student Employee</p>
+            <h3 class="timeline-title">Junior Data Analyst</h3>
+            <p>Part-time</p>
             <a href="https://www.uni.lu/snt-en/">SnT – Interdisciplinary Centre for Security, Reliability &amp;  Trust</a>
             <p class="timeline-responsibilities">
-• Streamlined internal workflows by improving documentation, triaging requests, and supporting process automation.<br><br>
+Description: Supported data management, automation, and reporting operations within the Technology Transfer Office, across database administration, API integration, cloud-based workflows, and process automation.<br><br>
 
-• Maintained and validated IP databases, ensuring data accuracy and consistency across systems.<br><br>
+• Maintained, validated, and updated relational databases and structured records, ensuring data integrity, consistency, and accuracy across multiple sources.<br><br>
 
-• Processed disclosure forms and supported compliance workflows within the Technology Transfer Office.<br><br>
+• Designed and implemented automated data validation and processing workflows using Python, SQL, and Excel/VBA, reducing manual effort and improving reliability.<br><br>
 
-• Collaborated with cross-functional teams to improve operational efficiency and data handling processes.
+• Developed REST API integrations and automated dataflow pipelines (ETL) enabling reliable system-to-system data exchange between internal platforms.<br><br>
+
+• Worked with Microsoft Azure and the Microsoft Power Platform to support cloud-based data workflows, integrations, and automated processes.<br><br>
+
+• Built validation checks, monitoring steps, and notification logic to detect data issues early and improve pipeline reliability.<br><br>
+
+• Performed data quality checks, data cleaning, and consistency controls on sensitive records, supporting compliance and audit readiness.<br><br>
+
+• Produced reporting, dashboards, and KPI summaries using Power BI, Excel, and Microsoft 365 for technical and non-technical stakeholders.<br><br>
+
+• Authored and maintained process documentation, technical specifications, and structured trackers to support traceability and continuity.<br><br>
+
+• Acted as first point of contact for researchers on data submissions, resolving queries and coordinating follow-up.
 </p>
           </div>
         </div>
-        <!-- Jul 2025 – Sep 2025: API Integration & Dataflow Automation Assistant -->
-        <div class="timeline-item">
-          <span class="timeline-date">Jul&nbsp;2025&nbsp;–&nbsp;Sept 2025</span> 
-          <div class="timeline-content">
-            <img src="images/snt.jpg" alt="SnT logo" class="company-logo" />
-            <h3 class="timeline-title">API Integration &amp; Dataflow Automation Assistant</h3>
-            <p>Seasonal Student Employee</p>
-            <a href="https://www.uni.lu/snt-en/">SnT – Interdisciplinary Centre for Security, Reliability &amp;  Trust</a>
-            <p class="timeline-responsibilities">
-• Integrated and maintained APIs to support efficient system operations and data exchange.<br><br>
-
-• Automated dataflows and reduced manual workload through scripting and workflow optimization.<br><br>
-
-• Maintained IP documentation and supported FOSS compliance pipelines.<br><br>
-
-• Collaborated with internal teams to streamline processes and improve system reliability.
-</p>
-          </div>
-        </div>
-        <!-- Mar 2025 – Jul 2025: IP Database Assistant -->
-        <div class="timeline-item">
-          <span class="timeline-date">Mar&nbsp;2025&nbsp;–&nbsp;Jul&nbsp;2025</span>
-          <div class="timeline-content">
-            <img src="images/snt.jpg" alt="SnT logo" class="company-logo" />
-            <h3 class="timeline-title">IP Database Assistant</h3>
-            <p>Student Employee</p>
-            <a href="https://www.uni.lu/snt-en/">SnT – Interdisciplinary Centre for Security, Reliability &amp;  Trust</a>
-            <p class="timeline-responsibilities">
-• Maintained and updated IP asset databases to support technology transfer operations.<br><br>
-
-• Reviewed and processed disclosure submissions, ensuring compliance with internal procedures.<br><br>
-
-• Acted as a primary point of contact for researchers submitting IP-related documentation.<br><br>
-
-• Ensured data integrity and resolved database inconsistencies in collaboration with stakeholders.
-</p>
-          </div>
-        </div>
+        
         <!-- Nov 2024 – Dec 2024: Research Support -->
         <div class="timeline-item">
-          <span class="timeline-date">Nov&nbsp;2024&nbsp;–&nbsp;Dec&nbsp;2024</span>
+          <span class="timeline-date">Nov&nbsp;2024&nbsp;–&nbsp;Feb&nbsp;2025</span>
           <div class="timeline-content">
             <img src="images/unilu.png" alt="UniLu logo" class="company-logo" />
-            <h3 class="timeline-title">Research Support – Metrics Evaluation</h3>
-            <p>Student Employee</p>
+            <h3 class="timeline-title">Quality Assurance Test Engineer</h3>
+            <p>Part-time</p>
             <a href="https://www.uni.lu/en/">University of Luxembourg</a>
             <p class="timeline-responsibilities">
-• Assisted in evaluating and validating research metrics using Python-based tools.<br><br>
+Description: Tested, validated, and documented Python-based command-line tooling used for research metrics evaluation. <br><br>
+ 
+• Executed structured functional testing of Python command-line tools, verifying outputs against expected results and documenting defects.<br><br>
 
-• Tested and improved command-line tool functionality through systematic validation.<br><br>
+• Validated data and metrics outputs through systematic checks, identifying inconsistencies and reporting issues for resolution.<br><br>
 
-• Provided feedback to enhance usability and contributed to improving documentation quality.
+• Analysed tool behaviour across scenarios and provided actionable feedback to improve usability, error handling, and debugging output.<br><br>
+
+• Improved technical documentation and user guidance, enhancing clarity, onboarding, and end-user experience.<br><br>
+
+• Strengthened reproducibility of analytical workflows through consistent test procedures and documented results.
 </p>
           </div>
         </div>
 
         <!-- Nov 2023 – Apr 2024: Software Developer -->
         <div class="timeline-item">
-          <span class="timeline-date">Nov&nbsp;2023&nbsp;–&nbsp;Apr&nbsp;2024</span>
+          <span class="timeline-date">Sep&nbsp;2023&nbsp;–&nbsp;Aug&nbsp;2024</span>
           <div class="timeline-content">
             <img src="images/bizcope.png" alt="Bizcope logo" class="company-logo" />
             <h3 class="timeline-title">Software Developer</h3>
             <p>Full-time Employee</p>
             <a href="https://www.bizcope.com/">Bizcope&nbsp;BD</a>
             <p class="timeline-responsibilities">
-• Developing and maintaining custom software solutions based on client and business requirements.<br><br>
+Description: Developed and maintained full-stack software solutions for web applications, mobile features, and eCommerce/ERP systems, working directly from client and business requirements.<br><br>
+ 
+• Developed backend functionality with SQL-backed data operations, including queries, data handling, and database integration.<br><br>
 
-• Working on web applications, mobile app features, and eCommerce/ERP-related systems.<br><br>
+• Contributed to mobile application features as part of cross-platform product delivery.<br><br>
 
-•  Collaborating with cross-functional teams to design, build, test, and deliver scalable digital products.<br><br>
+• Wrote clean, efficient, maintainable code, applying debugging, testing, and performance improvements throughout.<br><br>
 
-• Writing clean, efficient, and maintainable code while debugging, testing, and improving software performance.<br><br>
+• Collaborated with cross-functional teams (development, design, and business stakeholders) to design, build, test, and deliver scalable digital products.<br><br>
 
-• Supporting the full software development lifecycle, from planning and implementation to deployment and maintenance
-</p>
+• Supported the full software development lifecycle from requirements analysis and planning through implementation, deployment, and maintenance.<br><br>
+
+• Produced technical documentation and participated in code review and iterative improvement.
           </div>
         </div>
         <!-- Sep 2021 – May 2023: Undergraduate Teaching Assistant -->
@@ -881,13 +879,15 @@
             <p> Student Employee</p>
             <a href="https://www.northsouth.edu/">North&nbsp;South&nbsp;University</a>
             <p class="timeline-responsibilities">
-• Conducted tutorials and lab sessions for courses in C, C++, and Data Structures & Algorithms.<br><br>
+Description: Delivered tutorials and laboratory sessions for undergraduate programming courses in C and C++, supporting students across two academic years.<br><br>
+ 
+• Conducted tutorials and hands-on lab sessions for programming and data structures courses, teaching C and C++ fundamentals to undergraduate cohorts.<br><br>
 
-• Mentored students and provided academic support to strengthen problem-solving skills.<br><br>
+• Guided students through debugging, algorithm design, and problem-solving, explaining technical concepts clearly to learners at varying skill levels.<br><br>
 
-• Graded assignments and assisted in designing course materials and assessments.<br><br>
+• Assisted in designing course materials, lab exercises, and assessments.<br><br>
 
-• Supported faculty in delivering structured and effective programming education.
+• Evaluated assignments and provided structured feedback, mentoring students on coding practice and technical improvement.
 </p>
           </div>
         </div>
