@@ -1,15 +1,16 @@
-# 🌟 Jabin Tasnim Urmy – Portfolio
+# Jabin Tasnim Urmy — Portfolio (v3 "Aurora")
 
-Welcome to my personal portfolio repository!  
-This repo contains the source code and resources for my portfolio website, where I showcase my projects, skills, and achievements.  
+Same content as jabintasnimurmy.com, redesigned: animated aurora gradient background that shifts hue as you scroll, glassmorphism cards with gradient borders, 3D tilt on hover, morphing portrait blob, animated counters, project filters, and directional scroll in/out animations.
 
----
+## Run locally
+Open `index.html` in a browser, or `python3 -m http.server 8000`.
 
-## 📌 About Me
-Hi, I’m **Jabin Tasnim Urmy** 👋  
-💻 Passionate about technology, coding, and building impactful solutions.  
-🌱 Currently learning and exploring new tools & frameworks.  
-🎯 Goal: To grow as a developer and contribute to meaningful projects.  
+## Deploy
+Plain HTML/CSS/JS — works on GitHub Pages / Netlify / any static host with no build step.
 
----
+## Edit
+- Content → `index.html`
+- Colors / fonts → `:root` tokens at top of `styles.css`
+- Effects (tilt strength, hue shift, typing speed) → `script.js`
 
+All animations respect the user's reduced-motion preference.
