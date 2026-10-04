@@ -14,7 +14,7 @@
   });
 
   /* ---------- typed roles ---------- */
-  const roles = ['HPC Engineer', 'AI / ML Engineer', 'Software Engineer', 'Data & DevOps Engineer'];
+  const roles = ['HPC Engineer', 'AI / ML Engineer', 'Software Engineer', 'DevOps Engineer' , 'Data Engineer'];
   const roleEl = document.getElementById('roleType');
   if (reduced) roleEl.textContent = 'HPC & AI/ML Engineer';
   else {
