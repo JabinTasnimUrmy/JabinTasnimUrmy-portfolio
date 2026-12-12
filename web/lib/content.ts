@@ -34,12 +34,10 @@ export const nav: NavItem[] = [
 
 export const metrics: Metric[] = [
   { value: "3+", label: "Years in tech", detail: "Software Development · Data Analytics · Enterprise IT Support" },
-  { value: "25+", label: "Technical projects", detail: "Software, AI/ML, Data, DevOps and HPC" },
-  { value: "20+", label: "Technologies & tools", detail: "Python · SQL · Power BI · Azure · Docker · GitLab CI/CD" },
+  { value: "35+", label: "Technical projects", detail: "Software, AI/ML, Data, DevOps and HPC" },
+  { value: "60+", label: "Technologies & tools", detail: "Python · SQL · Power BI · Azure · Docker · GitLab CI/CD" },
   { value: "4", label: "Roles in Luxembourg", detail: "University of Luxembourg · SnT · RTL Group" },
 ];
-
-export const aboutLead = "Building reliable software, intelligent systems, and data-driven solutions.";
 
 export const about: string[] = [
   "I'm a software engineer pursuing a Master's in High Performance Computing at the University of Luxembourg, with professional experience spanning software development, data analytics, enterprise IT, and applied research.",
@@ -163,7 +161,7 @@ export const projects: Project[] = [
     title: "This portfolio",
     tagline: "Built with Next.js, TypeScript & Go",
     summary:
-      "I built this site with Next.js and TypeScript, adding project search, a command palette and iOS-style spring animations. The contact form runs through a Go API that validates requests, limits spam and stores messages in MongoDB. GitHub Actions runs automated tests on every push.",
+      "I designed and built this site with Next.js and TypeScript: project search and filters, a command palette, and an iOS-style design with liquid-glass cards and spring animations. It includes a Go contact API with validation, rate limiting and MongoDB storage, automated tests in GitHub Actions, and continuous deployment on Netlify.",
     categories: ["fullstack", "devops"],
     stack: ["Next.js", "TypeScript", "React", "Go", "MongoDB", "Docker", "GitHub Actions", "Vitest"],
     href: site.repo,
@@ -262,6 +260,7 @@ export const projects: Project[] = [
     categories: ["fullstack", "data"],
     stack: ["D3.js", "Node.js", "Express", "PostgreSQL", "PostGIS"],
     href: "https://github.com/JabinTasnimUrmy/VAST-Challenge-2022-MC3-Project/tree/main",
+    badge: "Team of two",
     media: { src: "/images/image-3.png", alt: "VAST Challenge application" },
   },
   // Private course repositories (available on request)

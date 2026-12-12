@@ -1,4 +1,4 @@
-import { about, aboutLead, certifications, degrees, focusAreas, roles, site, skills } from "@/lib/content";
+import { about, certifications, degrees, focusAreas, roles, site, skills } from "@/lib/content";
 import { formatPeriod } from "@/lib/utils";
 import CertLogo from "./CertLogo";
 
@@ -31,7 +31,6 @@ export function About() {
             </div>
           </div>
           <div className="panel about-text pop reveal" style={{ ["--delay" as string]: "120ms" }}>
-            <p className="about-lead grad-text">{aboutLead}</p>
             {about.map((paragraph) => (
               <p key={paragraph.slice(0, 24)}>{paragraph}</p>
             ))}
