@@ -1,0 +1,26 @@
+name: Monthly rebuild
+
+# Rebuilds the live site once a month so durations such as "Present · 4 mos" stay current.
+# Needs a Netlify build hook URL saved as the repository secret NETLIFY_BUILD_HOOK;
+# without it the job does nothing.
+on:
+  schedule:
+    - cron: "17 4 1 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  trigger:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger Netlify build
+        env:
+          HOOK: ${{ secrets.NETLIFY_BUILD_HOOK }}
+        run: |
+          if [ -z "$HOOK" ]; then
+            echo "NETLIFY_BUILD_HOOK is not set; skipping."
+            exit 0
+          fi
+          curl -fsS -X POST -d '{}' "$HOOK"

@@ -1,0 +1,28 @@
+# Local stack: MongoDB + the Go contact API.
+#   docker compose up --build
+# Then run the website with: cd web && NEXT_PUBLIC_CONTACT_API_URL=http://localhost:8080 npm run dev
+services:
+  mongo:
+    image: mongo:7
+    restart: unless-stopped
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo-data:/data/db
+
+  api:
+    build: ./api
+    restart: unless-stopped
+    depends_on:
+      - mongo
+    ports:
+      - "8080:8080"
+    environment:
+      PORT: "8080"
+      MONGO_URI: mongodb://mongo:27017
+      MONGO_DB: portfolio
+      ALLOWED_ORIGINS: http://localhost:3000
+      IP_SALT: local-dev-salt
+
+volumes:
+  mongo-data:
