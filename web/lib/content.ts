@@ -8,7 +8,7 @@ export const site = {
   github: "https://github.com/JabinTasnimUrmy",
   linkedin: "https://www.linkedin.com/in/jabin-tasnim-khan-urmy",
   url: "https://jabintasnimurmy.com",
-  /** Repository of this website. Change it if you publish the code under another name. */
+  /** Repository of this website. */
   repo: "https://github.com/JabinTasnimUrmy/JabinTasnimUrmy-portfolio",
   roles: [
     "Software Engineer",

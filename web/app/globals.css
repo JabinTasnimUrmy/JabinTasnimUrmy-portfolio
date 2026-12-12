@@ -1592,8 +1592,7 @@ a.contact-row:hover {
   box-shadow: none;
 }
 
-/* "Pop" cards (About, photo, education, certifications): same gentle lift
-   as the Experience and Project cards. */
+/* Hover lift for the About, photo, education and certification cards */
 .pop.is-settled {
   transition: transform 0.5s var(--spring), box-shadow 0.4s;
   transition-delay: 0ms;
@@ -1618,7 +1617,7 @@ a.contact-row:hover {
   object-fit: contain;
 }
 
-/* Tag chips everywhere behave like the Skills section tags */
+/* Tag chips turn blue on hover */
 .chip {
   cursor: default;
   transition: background 0.2s, color 0.2s, box-shadow 0.2s;
