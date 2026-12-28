@@ -1803,12 +1803,13 @@ a.contact-row:hover {
   grid-template-columns: 1fr;
 }
 .focus-chips {
-  margin-top: 22px;
+  grid-column: 1 / -1;
+  margin-top: 0;
 }
 
 @media (min-width: 1041px) {
   .container {
-    width: max(80%, min(1000px, 100% - 64px));
+    width: max(70%, min(1000px, 100% - 64px));
   }
   .section-head {
     max-width: 980px;
@@ -1820,7 +1821,7 @@ a.contact-row:hover {
     width: min(clamp(400px, 32vw, 580px), 100%);
   }
   .about-grid {
-    grid-template-columns: minmax(340px, 0.5fr) 1fr;
+    grid-template-columns: minmax(400px, 0.72fr) 1fr;
     align-items: stretch;
   }
   .photo-card-inner {
@@ -1830,7 +1831,7 @@ a.contact-row:hover {
   .photo-frame {
     height: 100%;
     aspect-ratio: auto;
-    min-height: 400px;
+    min-height: 380px;
     border-radius: inherit;
     box-shadow: none;
   }
@@ -1838,11 +1839,11 @@ a.contact-row:hover {
     display: flex;
     flex-direction: column;
     justify-content: center;
-    padding: 40px 48px;
+    padding: 30px 38px;
   }
   .about-text p {
     max-width: 90ch;
-    font-size: 18px;
+    font-size: 17px;
   }
   .tl-card {
     display: grid;
@@ -1880,6 +1881,9 @@ a.contact-row:hover {
 }
 
 @media (min-width: 1500px) {
+  .about-text p {
+    font-size: 19px;
+  }
   .project-grid {
     grid-template-columns: repeat(4, 1fr);
     gap: 22px;
@@ -1898,7 +1902,7 @@ a.contact-row:hover {
 
 @media (min-width: 681px) and (max-width: 1040px) {
   .about-grid {
-    grid-template-columns: 0.62fr 1fr;
+    grid-template-columns: 0.85fr 1fr;
     align-items: stretch;
   }
   .about-grid .photo-card {
@@ -1911,6 +1915,12 @@ a.contact-row:hover {
   .photo-frame {
     height: 100%;
     aspect-ratio: auto;
+  }
+  .about-text {
+    padding: 24px 26px;
+  }
+  .about-text p {
+    font-size: 16px;
   }
 }
 
@@ -2052,9 +2062,6 @@ a.contact-row:hover {
   .about-text p {
     margin-bottom: 12px;
     font-size: 16px;
-  }
-  .focus-chips {
-    margin-top: 14px;
   }
   .focus-chips .chip,
   .chips .chip {

@@ -36,13 +36,13 @@ export function About() {
                 <p key={paragraph.slice(0, 24)}>{paragraph}</p>
               ))}
             </div>
-            <div className="chips focus-chips">
-              {focusAreas.map((area) => (
-                <span key={area} className="chip">
-                  {area}
-                </span>
-              ))}
-            </div>
+          </div>
+          <div className="chips focus-chips reveal">
+            {focusAreas.map((area) => (
+              <span key={area} className="chip">
+                {area}
+              </span>
+            ))}
           </div>
         </div>
       </div>
