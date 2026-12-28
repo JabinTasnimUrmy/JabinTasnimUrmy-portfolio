@@ -10,6 +10,7 @@ export interface Project {
   stack: string[];
   /** Public repository or demo link. Omitted for private repositories. */
   href?: string;
+  demo?: string;
   media?: { src: string; alt: string };
   /** Shown as a small badge, e.g. "Team of two" or "Private repo". */
   badge?: string;

@@ -10,6 +10,7 @@ export const site = {
   url: "https://jabintasnimurmy.com",
   /** Repository of this website. */
   repo: "https://github.com/JabinTasnimUrmy/JabinTasnimUrmy-portfolio",
+  cv: "/files/Jabin_Urmy_CV.pdf",
   roles: [
     "Software Engineer",
     "Data Engineer",
@@ -19,7 +20,7 @@ export const site = {
     "Application Support Engineer",
   ],
   lede:
-    "I build reliable software, from a C++20 optimisation solver on an HPC cluster to data pipelines, support automation and full-stack web applications.",
+    "I automate workflows and build data pipelines, Power BI dashboards and web applications. I'm finishing a Master's in High Performance Computing at the University of Luxembourg.",
 };
 
 export const nav: NavItem[] = [
@@ -41,7 +42,7 @@ export const metrics: Metric[] = [
 
 export const about: string[] = [
   "I'm a software engineer pursuing a Master's in High Performance Computing at the University of Luxembourg, with professional experience spanning software development, data analytics, enterprise IT, and applied research.",
-  "Currently at RTL Group, I work with enterprise applications, incident management and workflow automation. Previously, at SnT, I developed a C++ optimisation solver and ran large-scale experiments on HPC infrastructure.",
+  "Currently at RTL Group, I automate support workflows, build Power BI dashboards and support enterprise applications. Previously, at SnT, I developed a C++ optimisation solver and ran large-scale experiments on HPC infrastructure.",
   "Beyond my professional roles, I build projects across full-stack development, data engineering, AI/ML, cloud and DevOps. I enjoy turning complex technical challenges into practical, maintainable solutions.",
 ];
 
@@ -63,13 +64,13 @@ export const roles: Role[] = [
     start: "2026-09",
     logo: "/images/rtl.png",
     summary:
-      "Support for business-critical enterprise applications in an international media group, with a focus on ticket handling, access management and automation.",
+      "Automation, Power BI reporting and support for business-critical enterprise applications in an international media group.",
     highlights: [
-      "Handle incidents, service requests and access requests in ServiceNow and follow each ticket through to closure with application owners.",
-      "Support user-account management and account lifecycle processes for enterprise applications, including Azure-connected services.",
       "Automated ServiceNow FQA/RQA ticket workflows and incoming-ticket checks to remove repetitive manual steps.",
       "Built a Power BI dashboard integrated with Power Automate that monitors the health of automated flows in development and production.",
+      "Handle incidents, service requests and access requests in ServiceNow and follow each ticket through to closure with application owners.",
       "Support business users of SAP S/4HANA, Kyriba and SAP Financial Consolidation and coordinate fixes with application owners.",
+      "Support user-account management and account lifecycle processes for enterprise applications, including Azure-connected services.",
     ],
     stack: ["ServiceNow", "Power Automate", "Power BI", "Microsoft 365", "SAP S/4HANA", "Kyriba"],
   },
@@ -157,14 +158,51 @@ export const roles: Role[] = [
 
 export const projects: Project[] = [
   {
-    id: "portfolio",
-    title: "This portfolio",
-    tagline: "Built with Next.js, TypeScript & Go",
+    id: "disclosure",
+    title: "Financial Disclosure Intelligence",
     summary:
-      "I designed and built this site with Next.js and TypeScript: project search and filters, a command palette, and an iOS-style design with liquid-glass cards and spring animations. It includes a Go contact API with validation, rate limiting and MongoDB storage, automated tests in GitHub Actions, and continuous deployment on Netlify.",
-    categories: ["fullstack", "devops"],
-    stack: ["Next.js", "TypeScript", "React", "Go", "MongoDB", "Docker", "GitHub Actions", "Vitest"],
-    href: site.repo,
+      "AI analyst for the official reports of 100 large listed companies. It plans its own research with seven tools, writes a short brief with a source for every sentence and checks each one before showing it. In the final test it answered 173 of 175 questions correctly and none wrongly.",
+    categories: ["ai", "data", "fullstack"],
+    stack: ["Python", "Databricks", "RAG", "LLM (GPT OSS 120B)", "FastAPI", "PySpark", "Docker", "GitHub Actions"],
+    href: "https://github.com/JabinTasnimUrmy/financial-disclosure-intelligence",
+    demo: "https://jabintasnimurmy.github.io/financial-disclosure-intelligence/",
+    media: { src: "/images/financial_disclosure.webp", alt: "A finished brief about Intel with sources and evidence" },
+    badge: "New",
+    featured: true,
+  },
+  {
+    id: "funds",
+    title: "Investment Fund Data Platform",
+    summary:
+      "Data platform that shows what investment funds own and where too much money sits in one place. An Airflow workflow cleans 5.6 million holdings with PySpark, loads them into PostgreSQL and builds the reporting tables with dbt in about two minutes on a laptop. 26 data tests check the result.",
+    categories: ["data"],
+    stack: ["Apache Airflow", "PySpark", "dbt", "PostgreSQL", "SQL", "Python", "Streamlit", "Docker"],
+    href: "https://github.com/JabinTasnimUrmy/investment-fund-data-platform",
+    media: { src: "/images/investment_funds.webp", alt: "Shock test page showing which funds lose most if a share price falls" },
+    badge: "New",
+    featured: true,
+  },
+  {
+    id: "devsecops",
+    title: "Azure DevSecOps Pipeline",
+    summary:
+      "Release pipeline that takes a Python service from a code change to production on a test Kubernetes cluster in Azure. Tests and three Trivy scans run first, then UAT, then a manual approval. The first run was blocked by 8 serious security findings, which I fixed before the release.",
+    categories: ["devops"],
+    stack: ["Azure DevOps", "Terraform", "Kubernetes (AKS)", "Docker", "Trivy", "FastAPI", "pytest"],
+    href: "https://github.com/JabinTasnimUrmy/azure-devsecops-pipeline",
+    media: { src: "/images/azure_devsecops.webp", alt: "Architecture of the Azure release pipeline" },
+    badge: "New",
+    featured: true,
+  },
+  {
+    id: "food",
+    title: "Food Batch Traceability",
+    summary:
+      "Recall tool for the quality team of a food company. It follows a batch of meat from the supplier to the stores, shows which products contain it and records which stores have removed them. It uses simulated data with 42 planted errors, and the checks find all of them.",
+    categories: ["data", "fullstack"],
+    stack: ["PostgreSQL", "SQL", "Python", "Streamlit", "Docker", "BPMN"],
+    href: "https://github.com/JabinTasnimUrmy/food-batch-traceability",
+    media: { src: "/images/food_traceability.webp", alt: "Home page of the food batch recall tool" },
     badge: "New",
     featured: true,
   },
@@ -176,7 +214,7 @@ export const projects: Project[] = [
     categories: ["ai", "fullstack"],
     stack: ["Python", "Flask", "Llama 3", "Sentence Transformers", "JavaScript", "GitHub API"],
     href: "https://github.com/JabinTasnimUrmy/my-projects/tree/main/repofinder-chatbot",
-    media: { src: "/videos/repofinder-demo.gif", alt: "RepoFinder AI demo" },
+    media: { src: "/images/repofinder.webp", alt: "RepoFinder AI with a project idea and the matching repository" },
     featured: true,
   },
   {
@@ -188,6 +226,17 @@ export const projects: Project[] = [
     stack: ["ReFrame", "OSU Micro-Benchmarks", "MPI", "EasyBuild", "EESSI", "Python"],
     href: "https://github.com/JabinTasnimUrmy/HPC_OMB_Regression_Tests",
     media: { src: "/images/aion_performance.png", alt: "MPI benchmark results" },
+    featured: true,
+  },
+  {
+    id: "portfolio",
+    title: "This portfolio",
+    tagline: "Built with Next.js, TypeScript & Go",
+    summary:
+      "I designed and built this site with Next.js and TypeScript: project search and filters, a command palette, and an iOS-style design with liquid-glass cards and spring animations. It includes a Go contact API with validation, rate limiting and MongoDB storage, automated tests in GitHub Actions, and continuous deployment on Netlify.",
+    categories: ["fullstack", "devops"],
+    stack: ["Next.js", "TypeScript", "React", "Go", "MongoDB", "Docker", "GitHub Actions", "Vitest"],
+    href: site.repo,
     featured: true,
   },
   {
@@ -281,14 +330,14 @@ function p(id: string, title: string, summary: string, categories: Project["cate
 }
 
 export const skills: SkillGroup[] = [
-  { id: "lang", label: "Languages", items: ["Python", "C++20", "C", "TypeScript", "JavaScript", "Go", "SQL", "Java", "Scala", "PHP", "Bash"] },
-  { id: "web", label: "Web & services", items: ["Next.js", "React", "Node.js", "Express", "Laravel", "Flask", "REST APIs", "MongoDB", "PostgreSQL", "MySQL"] },
+  { id: "lang", label: "Languages", items: ["Python", "C++20", "C", "TypeScript", "JavaScript", "Go", "SQL", "Java", "Scala", "PHP", "Bash", "PowerShell"] },
+  { id: "web", label: "Web & services", items: ["Next.js", "React", "Node.js", "Express", "Laravel", "Flask", "FastAPI", "REST APIs", "MongoDB", "PostgreSQL", "MySQL"] },
   { id: "hpc", label: "HPC", items: ["OpenMP", "MPI", "CUDA", "SLURM", "ReFrame", "OSU Benchmarks", "Profiling", "Chapel"] },
-  { id: "ops", label: "DevOps", items: ["Docker", "Docker Compose", "GitHub Actions", "GitLab CI/CD", "Ansible", "Vagrant", "Kubernetes", "Linux", "Git"] },
-  { id: "data", label: "Data", items: ["ETL", "Power BI", "Power Automate", "Apache Spark", "Hadoop", "Excel/VBA", "Azure", "PostGIS"] },
-  { id: "ai", label: "AI / ML", items: ["PyTorch", "Computer Vision", "OpenCV", "YOLO", "SegFormer", "LLM apps", "Sentence Transformers", "Spark MLlib"] },
+  { id: "ops", label: "DevOps", items: ["Docker", "Docker Compose", "GitHub Actions", "GitLab CI/CD", "Azure DevOps", "Terraform", "Kubernetes (AKS)", "Trivy", "Ansible", "Vagrant", "Linux", "Git"] },
+  { id: "data", label: "Data", items: ["ETL", "Power BI", "Power Automate", "PySpark", "Apache Spark", "Databricks", "Apache Airflow", "dbt", "Data warehousing", "Data quality tests", "Streamlit", "Hadoop", "Excel/VBA", "Azure", "PostGIS"] },
+  { id: "ai", label: "AI / ML", items: ["LLM apps", "RAG", "AI agents", "Vector search", "LLM evaluation", "PyTorch", "Computer Vision", "OpenCV", "YOLO", "SegFormer", "Sentence Transformers", "Spark MLlib"] },
   { id: "opt", label: "Optimisation", items: ["Genetic & memetic algorithms", "Island models", "MILP (Gurobi)", "Statistical testing"] },
-  { id: "eng", label: "Practices", items: ["Testing & validation", "Reproducibility", "ServiceNow / ITSM", "Documentation", "Code review", "Agile"] },
+  { id: "eng", label: "Practices", items: ["Testing & validation", "Security scanning", "Functional specifications", "BPMN", "Reproducibility", "ServiceNow / ITSM", "Documentation", "Code review", "Agile"] },
 ];
 
 export const degrees: Degree[] = [

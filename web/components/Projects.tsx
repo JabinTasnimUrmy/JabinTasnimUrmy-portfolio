@@ -67,9 +67,16 @@ function ProjectCard({ project, index }: { project: Project; index: number }) {
             ))}
           </div>
           {project.href ? (
-            <a className="project-link" href={project.href} target="_blank" rel="noopener noreferrer">
-              View code <ArrowIcon size={14} />
-            </a>
+            <div className="project-links">
+              {project.demo && (
+                <a className="project-link" href={project.demo} target="_blank" rel="noopener noreferrer">
+                  Live page <ArrowIcon size={14} />
+                </a>
+              )}
+              <a className="project-link" href={project.href} target="_blank" rel="noopener noreferrer">
+                View code <ArrowIcon size={14} />
+              </a>
+            </div>
           ) : (
             <span className="project-link" style={{ color: "var(--dim)" }}>
               Code available on request
@@ -85,6 +92,7 @@ function ProjectCard({ project, index }: { project: Project; index: number }) {
 export default function Projects() {
   const [category, setCategory] = useState<CategoryFilter>("all");
   const [query, setQuery] = useState("");
+  const [showAll, setShowAll] = useState(false);
   const counts = useMemo(() => countByCategory(projects), []);
   const visible = useMemo(() => filterProjects(projects, category, query), [category, query]);
 
@@ -119,12 +127,17 @@ export default function Projects() {
           </label>
         </div>
 
-        <div className="project-grid" aria-live="polite">
+        <div className={`project-grid ${showAll || query ? "" : "is-short"}`} aria-live="polite">
           {visible.map((project, i) => (
             <ProjectCard key={project.id} project={project} index={i} />
           ))}
           {visible.length === 0 && <div className="panel empty">No project matches “{query}”. Try another keyword.</div>}
         </div>
+        {!showAll && !query && visible.length > 6 && (
+          <button type="button" className="btn btn-ghost show-all" onClick={() => setShowAll(true)}>
+            Show all {visible.length} projects
+          </button>
+        )}
       </div>
     </section>
   );
