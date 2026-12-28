@@ -115,8 +115,8 @@ export default function Hero() {
               <a href="#projects" className="btn btn-primary">
                 Explore projects
               </a>
-              <a href="#contact" className="btn btn-ghost">
-                Get in touch
+              <a href={site.cv} className="btn btn-ghost" download>
+                Download CV
               </a>
               <a href={site.github} className="btn btn-ghost btn-icon" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
                 <GitHubIcon />
@@ -137,7 +137,7 @@ export default function Hero() {
           <div className="hero-visual reveal" style={{ ["--delay" as string]: "120ms" }}>
             <div className="ios-stage" ref={stageRef}>
               <div className="ios-squircle">
-                <img src="/images/avatar.webp" alt="Avatar of Jabin Urmy waving" width={871} height={900} />
+                <img src="/images/portrait.webp" alt="Portrait of Jabin Urmy" width={645} height={645} />
               </div>
               {WIDGETS.map((w, i) => (
                 <div key={w.id} className={`ios-widget-wrap ${w.id}`} style={{ ["--i" as string]: i }}>
