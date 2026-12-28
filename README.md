@@ -85,7 +85,7 @@ interactive parts (navigation, hero, project filters, contact form, command pale
 - **Contact form** with client-side validation that mirrors the server rules, a honeypot field against
   bots, and the three-step delivery chain described above.
 - **Visual design** in a clean iOS style: soft animated pastel background, translucent "liquid glass"
-  cards, home-screen-style widgets around the avatar with pointer parallax, spring animations and
+  cards, home-screen-style widgets around the portrait with pointer parallax, spring animations and
   scroll reveals. Everything is hand-written CSS, with no UI framework.
 - **Responsive** from phones to wide screens.
 
