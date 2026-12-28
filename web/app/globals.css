@@ -1808,7 +1808,7 @@ a.contact-row:hover {
 
 @media (min-width: 1041px) {
   .container {
-    width: min(1720px, 100% - clamp(64px, 7vw, 180px));
+    width: max(80%, min(1000px, 100% - 64px));
   }
   .section-head {
     max-width: 980px;
