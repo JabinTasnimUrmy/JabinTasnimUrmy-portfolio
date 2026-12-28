@@ -5,6 +5,7 @@ import Effects from "@/components/Effects";
 import Hero from "@/components/Hero";
 import Nav from "@/components/Nav";
 import Projects from "@/components/Projects";
+import TabBar from "@/components/TabBar";
 import { About, Certifications, Education, Experience, Footer, Skills } from "@/components/Sections";
 
 export default function Home() {
@@ -28,6 +29,7 @@ export default function Home() {
         <Contact />
       </main>
       <Footer />
+      <TabBar />
     </>
   );
 }

@@ -1,6 +1,6 @@
 import { about, certifications, degrees, focusAreas, roles, site, skills } from "@/lib/content";
-import { formatPeriod } from "@/lib/utils";
 import CertLogo from "./CertLogo";
+import RoleCard from "./RoleCard";
 
 function SectionHead({ eyebrow, title, sub }: { eyebrow: string; title: string; sub?: string }) {
   return (
@@ -26,15 +26,17 @@ export function About() {
           <div className="photo-card pop reveal">
             <div className="photo-card-inner">
               <div className="photo-frame">
-                <img src="/images/profile3.jpeg" alt="Jabin Urmy" loading="lazy" />
+                <img src="/images/about.webp" alt="Jabin Urmy in front of the RTL wall" loading="lazy" />
               </div>
             </div>
           </div>
-          <div className="panel about-text pop reveal" style={{ ["--delay" as string]: "120ms" }}>
-            {about.map((paragraph) => (
-              <p key={paragraph.slice(0, 24)}>{paragraph}</p>
-            ))}
-            <div className="chips focus-chips" style={{ marginTop: 22 }}>
+          <div className="panel about-text pop reveal">
+            <div>
+              {about.map((paragraph) => (
+                <p key={paragraph.slice(0, 24)}>{paragraph}</p>
+              ))}
+            </div>
+            <div className="chips focus-chips">
               {focusAreas.map((area) => (
                 <span key={area} className="chip">
                   {area}
@@ -57,31 +59,7 @@ export function Experience() {
           {roles.map((role, i) => (
             <li key={role.id} className={`tl-item reveal ${role.end ? "" : "is-current"}`} style={{ ["--delay" as string]: `${i * 60}ms` }}>
               <span className="tl-dot" aria-hidden="true" />
-              <article className="panel tl-card">
-                <div className="tl-head">
-                  <img src={role.logo} alt="" className="tl-logo" loading="lazy" />
-                  <div className="tl-meta">
-                    <span className="tl-period">{formatPeriod(role.start, role.end)}</span>
-                    <h3 className="tl-title">{role.title}</h3>
-                    <p className="tl-org">
-                      {role.org} · {role.place}
-                    </p>
-                  </div>
-                </div>
-                <p className="tl-summary">{role.summary}</p>
-                <ul className="tl-points">
-                  {role.highlights.map((h) => (
-                    <li key={h.slice(0, 32)}>{h}</li>
-                  ))}
-                </ul>
-                <div className="chips">
-                  {role.stack.map((s) => (
-                    <span key={s} className="chip">
-                      {s}
-                    </span>
-                  ))}
-                </div>
-              </article>
+              <RoleCard role={role} startOpen={i === 0} />
             </li>
           ))}
         </ol>
